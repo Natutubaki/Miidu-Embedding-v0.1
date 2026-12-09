@@ -2,7 +2,7 @@
 
 Miidu-Embedding-v0.1 は、固定語彙トークナイザーや埋め込みテーブルを一切用いず、任意の UTF-8 バイト列から直接 768 次元の埋め込みベクトルを生成する日本語テキスト埋め込みモデルです。1,024 バイト以下の短文から任意長の長文までを、単一の埋め込み空間で統一的に扱います。
 
-- モデルウェイト（Hugging Face Hub）: `https://huggingface.co/<YOUR_HF_REPO>`（公開後に URL を記載）
+- モデルウェイト（Hugging Face Hub）: `https://huggingface.co/natutubaki/Miidu-Embedding-v0.1/`
 
 ## JMTEB v1 全 28 タスク評価結果と参考比較
 
