@@ -1,0 +1,118 @@
+{
+  "task_name": "livedoor_news",
+  "category": "Clustering",
+  "provenance_layer": "non_wiki_17",
+  "metric_name": "v_measure_score",
+  "metric_value": 0.5436829045155496,
+  "details": {
+    "optimal_clustering_model_name": "AgglomerativeClustering",
+    "val_scores": {
+      "MiniBatchKMeans": {
+        "v_measure_score": 0.5462809303096494,
+        "homogeneity_score": 0.5294213136860533,
+        "completeness_score": 0.5642496687202371
+      },
+      "AgglomerativeClustering": {
+        "v_measure_score": 0.5498573075549753,
+        "homogeneity_score": 0.5426168672348713,
+        "completeness_score": 0.5572935875624226
+      },
+      "BisectingKMeans": {
+        "v_measure_score": 0.5348994200967115,
+        "homogeneity_score": 0.5320590653343503,
+        "completeness_score": 0.5377702636343746
+      },
+      "Birch": {
+        "v_measure_score": 0.49987631892687723,
+        "homogeneity_score": 0.4607602622082381,
+        "completeness_score": 0.5462499917744472
+      }
+    },
+    "test_scores": {
+      "AgglomerativeClustering": {
+        "v_measure_score": 0.5436829045155496,
+        "homogeneity_score": 0.5431419948203301,
+        "completeness_score": 0.5442248926579243
+      }
+    }
+  },
+  "elapsed_sec": 36.418,
+  "encode_stats": {
+    "calls": 2,
+    "cache_hits": 0,
+    "cache_misses": 2,
+    "shards_reused": 0,
+    "shards_computed": 2,
+    "total_texts": 2213,
+    "empty_texts": 2,
+    "truncated_texts": 0,
+    "long_query_trunc1024_count": 0,
+    "short_count": 157,
+    "long_count": 2056,
+    "max_raw_bytes": 17424,
+    "sum_raw_bytes": 6722702,
+    "sum_consumed_bytes": 6722704,
+    "max_chunk_count": 18,
+    "route_counts": {
+      "short_sym": 157,
+      "short_query": 0,
+      "short_doc": 0,
+      "long_w_long": 2056
+    },
+    "modes_seen": {
+      "sym": 2213,
+      "query": 0,
+      "doc": 0
+    }
+  },
+  "splits_provenance": {
+    "val": {
+      "hf_repo": "sbintuitions/JMTEB",
+      "hf_revision": "6064d6d00e3eccca0f9673621022b409f79d1a18",
+      "hf_name": "livedoor_news",
+      "hf_split": "validation",
+      "num_rows": 1106,
+      "columns": [
+        "url",
+        "timestamp",
+        "title",
+        "text",
+        "label"
+      ],
+      "cache_files": [
+        {
+          "filename": "jmteb-validation.arrow",
+          "sha256": "02ee70abf9546600def6b3c888b3b9fddfef89a2a97924effb24dea26f8a3859"
+        }
+      ],
+      "ordered_input_sha256": "7b212cbb21300dafb40b90dfba62c8e825678cfaab099e9918d9e9818fdd94f6"
+    },
+    "test": {
+      "hf_repo": "sbintuitions/JMTEB",
+      "hf_revision": "6064d6d00e3eccca0f9673621022b409f79d1a18",
+      "hf_name": "livedoor_news",
+      "hf_split": "test",
+      "num_rows": 1107,
+      "columns": [
+        "url",
+        "timestamp",
+        "title",
+        "text",
+        "label"
+      ],
+      "cache_files": [
+        {
+          "filename": "jmteb-test.arrow",
+          "sha256": "7c04493f90892fc97040bc4413be9ce4c0347475460910ded4afb63beb113a0a"
+        }
+      ],
+      "ordered_input_sha256": "036b9e8c6477dbb5c4fb1a9869e6647bc15e355068d5a992dc5eb3a17aff7757"
+    }
+  },
+  "bundle_manifest_sha256": "aefcf470b5405f6de68b91659f2747f78fbbe5b7037c862ea93c7b367f869e67",
+  "hf_dataset_revision": "6064d6d00e3eccca0f9673621022b409f79d1a18",
+  "profile": "unbounded",
+  "infer_dtype": "bf16",
+  "note": "",
+  "completed_at": "2026-12-08T21:19:14+0000"
+}

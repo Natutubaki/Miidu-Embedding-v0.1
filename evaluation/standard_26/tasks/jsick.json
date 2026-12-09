@@ -1,0 +1,111 @@
+{
+  "task_name": "jsick",
+  "category": "STS",
+  "provenance_layer": "non_wiki_17",
+  "metric_name": "spearman",
+  "metric_value": 0.814094121093166,
+  "details": {
+    "optimal_similarity_metric": "cosine_similarity",
+    "val_scores": {
+      "cosine_similarity": {
+        "pearson": 0.8277612446229745,
+        "spearman": 0.8233767103144874
+      },
+      "manhatten_distance": {
+        "pearson": 0.8372839062306108,
+        "spearman": 0.8231150001512857
+      },
+      "euclidean_distance": {
+        "pearson": 0.8372839062306108,
+        "spearman": 0.8231150001512857
+      },
+      "dot_score": {
+        "pearson": 0.8277612323510936,
+        "spearman": 0.823376501021322
+      }
+    },
+    "test_scores": {
+      "cosine_similarity": {
+        "pearson": 0.8159919211981829,
+        "spearman": 0.814094121093166
+      }
+    }
+  },
+  "elapsed_sec": 11.181,
+  "encode_stats": {
+    "calls": 4,
+    "cache_hits": 0,
+    "cache_misses": 4,
+    "shards_reused": 0,
+    "shards_computed": 4,
+    "total_texts": 7942,
+    "empty_texts": 0,
+    "truncated_texts": 0,
+    "long_query_trunc1024_count": 0,
+    "short_count": 7942,
+    "long_count": 0,
+    "max_raw_bytes": 207,
+    "sum_raw_bytes": 509982,
+    "sum_consumed_bytes": 509982,
+    "max_chunk_count": 0,
+    "route_counts": {
+      "short_sym": 7942,
+      "short_query": 0,
+      "short_doc": 0,
+      "long_w_long": 0
+    },
+    "modes_seen": {
+      "sym": 7942,
+      "query": 0,
+      "doc": 0
+    }
+  },
+  "splits_provenance": {
+    "val": {
+      "hf_repo": "sbintuitions/JMTEB",
+      "hf_revision": "6064d6d00e3eccca0f9673621022b409f79d1a18",
+      "hf_name": "jsick",
+      "hf_split": "validation",
+      "num_rows": 1985,
+      "columns": [
+        "idx",
+        "sentence1",
+        "sentence2",
+        "label"
+      ],
+      "cache_files": [
+        {
+          "filename": "jmteb-validation.arrow",
+          "sha256": "03d487ddcd944e063ece6afb0101e4e27f414e82f1712296666efe8221f0a30d"
+        }
+      ],
+      "ordered_input_sha256": "e0d649147e2a9e2a7d6a3e64d413e9567565be5ac54684b36b194617ed535ae9"
+    },
+    "test": {
+      "hf_repo": "sbintuitions/JMTEB",
+      "hf_revision": "6064d6d00e3eccca0f9673621022b409f79d1a18",
+      "hf_name": "jsick",
+      "hf_split": "test",
+      "num_rows": 1986,
+      "columns": [
+        "idx",
+        "sentence1",
+        "sentence2",
+        "label"
+      ],
+      "cache_files": [
+        {
+          "filename": "jmteb-test.arrow",
+          "sha256": "e6a8510962aabb077d5a093e60251b2c5b233aaa066f3b8eb061baa73fe0f195"
+        }
+      ],
+      "ordered_input_sha256": "a9c9b894fff0d76f8666a12b91b4fa4358e6788342f20dcba467a0c48c5ea541"
+    }
+  },
+  "bundle_manifest_sha256": "aefcf470b5405f6de68b91659f2747f78fbbe5b7037c862ea93c7b367f869e67",
+  "hf_dataset_revision": "6064d6d00e3eccca0f9673621022b409f79d1a18",
+  "profile": "unbounded",
+  "infer_dtype": "bf16",
+  "note": "",
+  "completed_at": "2026-12-08T21:19:26+0000"
+}

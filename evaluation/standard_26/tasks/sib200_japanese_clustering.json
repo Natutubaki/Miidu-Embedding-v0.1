@@ -1,0 +1,114 @@
+{
+  "task_name": "sib200_japanese_clustering",
+  "category": "Clustering",
+  "provenance_layer": "wiki_related_9",
+  "metric_name": "v_measure_score",
+  "metric_value": 0.3629390563437127,
+  "details": {
+    "optimal_clustering_model_name": "AgglomerativeClustering",
+    "val_scores": {
+      "MiniBatchKMeans": {
+        "v_measure_score": 0.36641528304968735,
+        "homogeneity_score": 0.35677486391684476,
+        "completeness_score": 0.3765911585882733
+      },
+      "AgglomerativeClustering": {
+        "v_measure_score": 0.3946858925197216,
+        "homogeneity_score": 0.3920285842042587,
+        "completeness_score": 0.39737947103753724
+      },
+      "BisectingKMeans": {
+        "v_measure_score": 0.2736299041075311,
+        "homogeneity_score": 0.26957787325475135,
+        "completeness_score": 0.2778056061923336
+      },
+      "Birch": {
+        "v_measure_score": 0.28853403600425714,
+        "homogeneity_score": 0.2599704554969322,
+        "completeness_score": 0.3241490762526556
+      }
+    },
+    "test_scores": {
+      "AgglomerativeClustering": {
+        "v_measure_score": 0.3629390563437127,
+        "homogeneity_score": 0.360872032592524,
+        "completeness_score": 0.3650298957445313
+      }
+    }
+  },
+  "elapsed_sec": 13.165,
+  "encode_stats": {
+    "calls": 2,
+    "cache_hits": 0,
+    "cache_misses": 2,
+    "shards_reused": 0,
+    "shards_computed": 2,
+    "total_texts": 303,
+    "empty_texts": 0,
+    "truncated_texts": 0,
+    "long_query_trunc1024_count": 0,
+    "short_count": 303,
+    "long_count": 0,
+    "max_raw_bytes": 407,
+    "sum_raw_bytes": 49032,
+    "sum_consumed_bytes": 49032,
+    "max_chunk_count": 0,
+    "route_counts": {
+      "short_sym": 303,
+      "short_query": 0,
+      "short_doc": 0,
+      "long_w_long": 0
+    },
+    "modes_seen": {
+      "sym": 303,
+      "query": 0,
+      "doc": 0
+    }
+  },
+  "splits_provenance": {
+    "val": {
+      "hf_repo": "sbintuitions/JMTEB",
+      "hf_revision": "6064d6d00e3eccca0f9673621022b409f79d1a18",
+      "hf_name": "sib200_japanese_clustering",
+      "hf_split": "validation",
+      "num_rows": 99,
+      "columns": [
+        "id",
+        "text",
+        "label"
+      ],
+      "cache_files": [
+        {
+          "filename": "jmteb-validation.arrow",
+          "sha256": "c3476d959403c069f360beb285885bb254917c70f67831e62f5cb42e95f8ba64"
+        }
+      ],
+      "ordered_input_sha256": "71b158ae8d03fbbac057c1100b8ad9f695cdfdf210deed9a267b8a9a7a81ff41"
+    },
+    "test": {
+      "hf_repo": "sbintuitions/JMTEB",
+      "hf_revision": "6064d6d00e3eccca0f9673621022b409f79d1a18",
+      "hf_name": "sib200_japanese_clustering",
+      "hf_split": "test",
+      "num_rows": 204,
+      "columns": [
+        "id",
+        "text",
+        "label"
+      ],
+      "cache_files": [
+        {
+          "filename": "jmteb-test.arrow",
+          "sha256": "99232f62d36c04783b776238ee194934c4f674a95b79b0e52e3b5b3db83867b1"
+        }
+      ],
+      "ordered_input_sha256": "c5fed44d789e8a586808929b60498c5d05514fcb344bc12653eec5094f091337"
+    }
+  },
+  "bundle_manifest_sha256": "aefcf470b5405f6de68b91659f2747f78fbbe5b7037c862ea93c7b367f869e67",
+  "hf_dataset_revision": "6064d6d00e3eccca0f9673621022b409f79d1a18",
+  "profile": "unbounded",
+  "infer_dtype": "bf16",
+  "note": "",
+  "completed_at": "2026-12-08T21:15:06+0000"
+}

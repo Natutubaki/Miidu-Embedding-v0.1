@@ -1,0 +1,129 @@
+{
+  "task_name": "mldr_reranking",
+  "category": "Reranking",
+  "provenance_layer": "wiki_related_9",
+  "metric_name": "ndcg@10",
+  "metric_value": 0.9594853075883367,
+  "details": {
+    "optimal_distance_metric": "cosine_similarity",
+    "val_scores": {
+      "cosine_similarity": {
+        "ndcg@10": 0.9507548735943915,
+        "ndcg@20": 0.9507548735943915,
+        "ndcg@40": 0.9507548735943915
+      },
+      "dot_score": {
+        "ndcg@10": 0.9507548735943915,
+        "ndcg@20": 0.9507548735943915,
+        "ndcg@40": 0.9507548735943915
+      },
+      "euclidean_distance": {
+        "ndcg@10": 0.9507548735943915,
+        "ndcg@20": 0.9507548735943915,
+        "ndcg@40": 0.9507548735943915
+      }
+    },
+    "test_scores": {
+      "cosine_similarity": {
+        "ndcg@10": 0.9594853075883367,
+        "ndcg@20": 0.9594853075883367,
+        "ndcg@40": 0.9594853075883367
+      }
+    }
+  },
+  "elapsed_sec": 301.17,
+  "encode_stats": {
+    "calls": 3,
+    "cache_hits": 0,
+    "cache_misses": 3,
+    "shards_reused": 0,
+    "shards_computed": 3,
+    "total_texts": 5739,
+    "empty_texts": 0,
+    "truncated_texts": 0,
+    "long_query_trunc1024_count": 0,
+    "short_count": 393,
+    "long_count": 5346,
+    "max_raw_bytes": 280299,
+    "sum_raw_bytes": 95218710,
+    "sum_consumed_bytes": 95218710,
+    "max_chunk_count": 274,
+    "route_counts": {
+      "short_sym": 0,
+      "short_query": 393,
+      "short_doc": 0,
+      "long_w_long": 5346
+    },
+    "modes_seen": {
+      "sym": 0,
+      "query": 400,
+      "doc": 5339
+    }
+  },
+  "splits_provenance": {
+    "val_query": {
+      "hf_repo": "sbintuitions/JMTEB",
+      "hf_revision": "6064d6d00e3eccca0f9673621022b409f79d1a18",
+      "hf_name": "mldr-reranking-query",
+      "hf_split": "validation",
+      "num_rows": 200,
+      "columns": [
+        "query_id",
+        "query",
+        "retrieved_docs",
+        "relevance_scores"
+      ],
+      "cache_files": [
+        {
+          "filename": "jmteb-validation.arrow",
+          "sha256": "b525629e3b217557ae2c12e94c044e04ca24bd7f3198bbceb56113032c9be75e"
+        }
+      ],
+      "ordered_input_sha256": "5ecd1afa0b915c91d6407cf30c49c20e43596792feb1685349cfd1ff519d5fcc"
+    },
+    "test_query": {
+      "hf_repo": "sbintuitions/JMTEB",
+      "hf_revision": "6064d6d00e3eccca0f9673621022b409f79d1a18",
+      "hf_name": "mldr-reranking-query",
+      "hf_split": "test",
+      "num_rows": 200,
+      "columns": [
+        "query_id",
+        "query",
+        "retrieved_docs",
+        "relevance_scores"
+      ],
+      "cache_files": [
+        {
+          "filename": "jmteb-test.arrow",
+          "sha256": "448d53cb0885d202586ddc8476385621804644292c596f2a34ec6b9904dc5a52"
+        }
+      ],
+      "ordered_input_sha256": "2c0c1a9ce5e89cc7431218b392b743451d4e1df7108cff0e400a2808241d39f3"
+    },
+    "doc": {
+      "hf_repo": "sbintuitions/JMTEB",
+      "hf_revision": "6064d6d00e3eccca0f9673621022b409f79d1a18",
+      "hf_name": "mldr-reranking-corpus",
+      "hf_split": "corpus",
+      "num_rows": 5339,
+      "columns": [
+        "docid",
+        "text"
+      ],
+      "cache_files": [
+        {
+          "filename": "jmteb-corpus.arrow",
+          "sha256": "ceee7acb527a4d6345a1a50a0dd97ea09746eeffb13f5ecf0483cde579326bdc"
+        }
+      ],
+      "ordered_input_sha256": "d59dfa2f1c9c35256c5b746a91db40c817dcd5a93d58ebad0e3709c51b33bcd7"
+    }
+  },
+  "bundle_manifest_sha256": "aefcf470b5405f6de68b91659f2747f78fbbe5b7037c862ea93c7b367f869e67",
+  "hf_dataset_revision": "6064d6d00e3eccca0f9673621022b409f79d1a18",
+  "profile": "unbounded",
+  "infer_dtype": "bf16",
+  "note": "",
+  "completed_at": "2026-12-08T21:24:27+0000"
+}

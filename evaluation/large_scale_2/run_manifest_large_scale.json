@@ -1,0 +1,35 @@
+{
+  "phase_id": "phase27_diag_jmteb2_colab_b",
+  "bundle_manifest_sha256": "aefcf470b5405f6de68b91659f2747f78fbbe5b7037c862ea93c7b367f869e67",
+  "code_bundle_sha256": "5fd6a8e5fefbf6d001f7df3c8347e99f384aed67c112c24fe0fe0153f9dd5f4b",
+  "jmteb_provenance": {
+    "repo_dir": "/content/JMTEB",
+    "commit": "2ff5affa1c88dd4e29537802b4d74b0910f76261",
+    "git_diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "dirty": false
+  },
+  "hf_dataset_revision": "6064d6d00e3eccca0f9673621022b409f79d1a18",
+  "profile": "unbounded",
+  "infer_dtype": "bf16",
+  "preflight": {
+    "python": "3.13.16",
+    "torch": "2.14.1+cu130",
+    "cuda_available": true,
+    "out_disk_free_gb": 223.18,
+    "cache_disk_free_gb": 223.18,
+    "gpu_name": "NVIDIA L4",
+    "gpu_vram_gb": 22.03
+  },
+  "tasks": {
+    "mrtydi": {
+      "path": "/content/drive/MyDrive/p27_diag_jmteb_colab_v1/phase_b_2/tasks/mrtydi.json",
+      "sha256": "e140acf74c33dd5e2d3bcaf08a0a83d39b10d770f8d32158bd9769567ad1ec32",
+      "metric_value": 0.17891600739578803
+    },
+    "miracl_retrieval": {
+      "path": "/content/drive/MyDrive/p27_diag_jmteb_colab_v1/phase_b_2/tasks/miracl_retrieval.json",
+      "sha256": "28b3bbcb0d8f4a693477010183d0abb069bbf6815f2f0db8712d26f824992ac0",
+      "metric_value": 0.3110611663840164
+    }
+  }
+}

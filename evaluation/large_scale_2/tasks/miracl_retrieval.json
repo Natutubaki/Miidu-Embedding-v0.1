@@ -1,0 +1,99 @@
+{
+  "task_name": "miracl_retrieval",
+  "category": "Retrieval",
+  "provenance_layer": "phase_b_wiki_2",
+  "metric_name": "ndcg@10",
+  "metric_value": 0.3110611663840164,
+  "details": {
+    "optimal_distance_metric": "cosine_similarity",
+    "val_scores": {
+      "cosine_similarity": {
+        "accuracy@1": 0.20881226053639848,
+        "accuracy@3": 0.3946360153256705,
+        "accuracy@5": 0.4818007662835249,
+        "accuracy@10": 0.6101532567049809,
+        "accuracy@20": 0.7088122605363985,
+        "accuracy@30": 0.7528735632183908,
+        "accuracy@50": 0.803639846743295,
+        "ndcg@10": 0.3160442374794499,
+        "mrr@50": 0.3343949709021429
+      },
+      "dot_score": {
+        "accuracy@1": 0.20881226053639848,
+        "accuracy@3": 0.3946360153256705,
+        "accuracy@5": 0.4818007662835249,
+        "accuracy@10": 0.6101532567049809,
+        "accuracy@20": 0.7088122605363985,
+        "accuracy@30": 0.7528735632183908,
+        "accuracy@50": 0.803639846743295,
+        "ndcg@10": 0.3160442374794499,
+        "mrr@50": 0.3343949709021429
+      },
+      "euclidean_distance": {
+        "accuracy@1": 0.20881226053639848,
+        "accuracy@3": 0.3946360153256705,
+        "accuracy@5": 0.4818007662835249,
+        "accuracy@10": 0.6101532567049809,
+        "accuracy@20": 0.7088122605363985,
+        "accuracy@30": 0.7528735632183908,
+        "accuracy@50": 0.803639846743295,
+        "ndcg@10": 0.3160442374794499,
+        "mrr@50": 0.3343949709021429
+      }
+    },
+    "test_scores": {
+      "cosine_similarity": {
+        "accuracy@1": 0.2127906976744186,
+        "accuracy@3": 0.3825581395348837,
+        "accuracy@5": 0.4848837209302326,
+        "accuracy@10": 0.6011627906976744,
+        "accuracy@20": 0.708139534883721,
+        "accuracy@30": 0.7476744186046511,
+        "accuracy@50": 0.8174418604651162,
+        "ndcg@10": 0.3110611663840164,
+        "mrr@50": 0.33854010271307355
+      }
+    }
+  },
+  "elapsed_sec": 7603.335,
+  "cumulative_budget_sec": 15381.052,
+  "encode_stats": {
+    "calls": 72,
+    "cache_hits": 0,
+    "cache_misses": 2,
+    "shards_reused": 0,
+    "shards_computed": 72,
+    "total_texts": 6955518,
+    "empty_texts": 0,
+    "truncated_texts": 0,
+    "long_query_trunc1024_count": 0,
+    "short_count": 6604997,
+    "long_count": 350521,
+    "max_raw_bytes": 75106,
+    "sum_raw_bytes": 2840391792,
+    "sum_consumed_bytes": 2840391792,
+    "max_chunk_count": 74,
+    "route_counts": {
+      "short_sym": 0,
+      "short_query": 1904,
+      "short_doc": 6603093,
+      "long_w_long": 350521
+    },
+    "modes_seen": {
+      "sym": 0,
+      "query": 1904,
+      "doc": 6953614
+    }
+  },
+  "shard_summary": {
+    "num_shards": 70,
+    "reused": 0,
+    "computed": 70
+  },
+  "bundle_manifest_sha256": "aefcf470b5405f6de68b91659f2747f78fbbe5b7037c862ea93c7b367f869e67",
+  "code_bundle_sha256": "5fd6a8e5fefbf6d001f7df3c8347e99f384aed67c112c24fe0fe0153f9dd5f4b",
+  "hf_dataset_revision": "6064d6d00e3eccca0f9673621022b409f79d1a18",
+  "jmteb_commit": "2ff5affa1c88dd4e29537802b4d74b0910f76261",
+  "profile": "unbounded",
+  "infer_dtype": "bf16"
+}

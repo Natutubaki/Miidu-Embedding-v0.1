@@ -1,0 +1,29 @@
+# Model weights
+*.pt
+*.pth
+*.safetensors
+*.ckpt
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# IDE
+.vscode/
+.idea/
+
+# Training artifacts
+checkpoints/
+wandb/
+logs/
+
+# OS
+.DS_Store
+Thumbs.db

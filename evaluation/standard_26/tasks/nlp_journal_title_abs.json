@@ -1,0 +1,151 @@
+{
+  "task_name": "nlp_journal_title_abs",
+  "category": "Retrieval",
+  "provenance_layer": "non_wiki_17",
+  "metric_name": "ndcg@10",
+  "metric_value": 0.8684527538399011,
+  "details": {
+    "optimal_distance_metric": "cosine_similarity",
+    "val_scores": {
+      "cosine_similarity": {
+        "accuracy@1": 0.8346456692913385,
+        "accuracy@3": 0.9448818897637795,
+        "accuracy@5": 0.952755905511811,
+        "accuracy@10": 0.984251968503937,
+        "accuracy@20": 1.0,
+        "accuracy@30": 1.0,
+        "accuracy@50": 1.0,
+        "ndcg@10": 0.9117998807925813,
+        "mrr@50": 0.8893138357705287
+      },
+      "dot_score": {
+        "accuracy@1": 0.8346456692913385,
+        "accuracy@3": 0.9448818897637795,
+        "accuracy@5": 0.952755905511811,
+        "accuracy@10": 0.984251968503937,
+        "accuracy@20": 1.0,
+        "accuracy@30": 1.0,
+        "accuracy@50": 1.0,
+        "ndcg@10": 0.9117998807925813,
+        "mrr@50": 0.8893138357705287
+      },
+      "euclidean_distance": {
+        "accuracy@1": 0.8346456692913385,
+        "accuracy@3": 0.9448818897637795,
+        "accuracy@5": 0.952755905511811,
+        "accuracy@10": 0.984251968503937,
+        "accuracy@20": 1.0,
+        "accuracy@30": 1.0,
+        "accuracy@50": 1.0,
+        "ndcg@10": 0.9117998807925813,
+        "mrr@50": 0.8893138357705287
+      }
+    },
+    "test_scores": {
+      "cosine_similarity": {
+        "accuracy@1": 0.7705882352941177,
+        "accuracy@3": 0.9058823529411765,
+        "accuracy@5": 0.9333333333333333,
+        "accuracy@10": 0.9490196078431372,
+        "accuracy@20": 0.9705882352941176,
+        "accuracy@30": 0.9764705882352941,
+        "accuracy@50": 0.9823529411764705,
+        "ndcg@10": 0.8684527538399011,
+        "mrr@50": 0.8434982286928575
+      }
+    }
+  },
+  "elapsed_sec": 17.917,
+  "encode_stats": {
+    "calls": 3,
+    "cache_hits": 0,
+    "cache_misses": 3,
+    "shards_reused": 0,
+    "shards_computed": 3,
+    "total_texts": 1274,
+    "empty_texts": 0,
+    "truncated_texts": 0,
+    "long_query_trunc1024_count": 0,
+    "short_count": 803,
+    "long_count": 471,
+    "max_raw_bytes": 3608,
+    "sum_raw_bytes": 875945,
+    "sum_consumed_bytes": 875945,
+    "max_chunk_count": 4,
+    "route_counts": {
+      "short_sym": 0,
+      "short_query": 637,
+      "short_doc": 166,
+      "long_w_long": 471
+    },
+    "modes_seen": {
+      "sym": 0,
+      "query": 637,
+      "doc": 637
+    }
+  },
+  "splits_provenance": {
+    "val_query": {
+      "hf_repo": "sbintuitions/JMTEB",
+      "hf_revision": "6064d6d00e3eccca0f9673621022b409f79d1a18",
+      "hf_name": "nlp_journal_title_abs-query",
+      "hf_split": "validation",
+      "num_rows": 127,
+      "columns": [
+        "qid",
+        "query",
+        "relevant_docs"
+      ],
+      "cache_files": [
+        {
+          "filename": "jmteb-validation.arrow",
+          "sha256": "440a9bd3ed3574dbc150ecf0531543b6ae975f7975c206340447e222751919c6"
+        }
+      ],
+      "ordered_input_sha256": "59620efe566a3fa0f7675c9cff24c7bf504bb366210f2f07c6b0b7d439849b26"
+    },
+    "test_query": {
+      "hf_repo": "sbintuitions/JMTEB",
+      "hf_revision": "6064d6d00e3eccca0f9673621022b409f79d1a18",
+      "hf_name": "nlp_journal_title_abs-query",
+      "hf_split": "test",
+      "num_rows": 510,
+      "columns": [
+        "qid",
+        "query",
+        "relevant_docs"
+      ],
+      "cache_files": [
+        {
+          "filename": "jmteb-test.arrow",
+          "sha256": "b55b9e2ae8b98c44a0b8593eb6b242ffe18aeaf32f160e73cd085489cbb60a2d"
+        }
+      ],
+      "ordered_input_sha256": "0d11cf8ca1be737de937345f93f799b5a074a4d496db42f0312f2ddbd5dc2097"
+    },
+    "doc": {
+      "hf_repo": "sbintuitions/JMTEB",
+      "hf_revision": "6064d6d00e3eccca0f9673621022b409f79d1a18",
+      "hf_name": "nlp_journal_title_abs-corpus",
+      "hf_split": "corpus",
+      "num_rows": 637,
+      "columns": [
+        "docid",
+        "text"
+      ],
+      "cache_files": [
+        {
+          "filename": "jmteb-corpus.arrow",
+          "sha256": "d78490fa86b94ebf2918a20f19b48131912e7059eb325d236cfed891cc052002"
+        }
+      ],
+      "ordered_input_sha256": "155eec260f48f58be61b02b50ccca4ba9dd10beab93c1d4d1231698b878fe981"
+    }
+  },
+  "bundle_manifest_sha256": "aefcf470b5405f6de68b91659f2747f78fbbe5b7037c862ea93c7b367f869e67",
+  "hf_dataset_revision": "6064d6d00e3eccca0f9673621022b409f79d1a18",
+  "profile": "unbounded",
+  "infer_dtype": "bf16",
+  "note": "",
+  "completed_at": "2026-12-08T21:15:34+0000"
+}

@@ -1,0 +1,120 @@
+{
+  "task_name": "sib200_japanese_classification",
+  "category": "Classification",
+  "provenance_layer": "wiki_related_9",
+  "metric_name": "macro_f1",
+  "metric_value": 0.793160588727091,
+  "details": {
+    "optimal_classifier_name": "logreg",
+    "val_scores": {
+      "knn_cosine_k_2": {
+        "accuracy": 0.7373737373737373,
+        "macro_f1": 0.7312570255249292
+      },
+      "logreg": {
+        "accuracy": 0.7878787878787878,
+        "macro_f1": 0.7573783665298391
+      }
+    },
+    "test_scores": {
+      "logreg": {
+        "accuracy": 0.8333333333333334,
+        "macro_f1": 0.793160588727091
+      }
+    }
+  },
+  "elapsed_sec": 10.164,
+  "encode_stats": {
+    "calls": 3,
+    "cache_hits": 0,
+    "cache_misses": 3,
+    "shards_reused": 0,
+    "shards_computed": 3,
+    "total_texts": 1004,
+    "empty_texts": 0,
+    "truncated_texts": 0,
+    "long_query_trunc1024_count": 0,
+    "short_count": 1004,
+    "long_count": 0,
+    "max_raw_bytes": 407,
+    "sum_raw_bytes": 166616,
+    "sum_consumed_bytes": 166616,
+    "max_chunk_count": 0,
+    "route_counts": {
+      "short_sym": 1004,
+      "short_query": 0,
+      "short_doc": 0,
+      "long_w_long": 0
+    },
+    "modes_seen": {
+      "sym": 1004,
+      "query": 0,
+      "doc": 0
+    }
+  },
+  "splits_provenance": {
+    "train": {
+      "hf_repo": "sbintuitions/JMTEB",
+      "hf_revision": "6064d6d00e3eccca0f9673621022b409f79d1a18",
+      "hf_name": "sib200_japanese_classification",
+      "hf_split": "train",
+      "num_rows": 701,
+      "columns": [
+        "id",
+        "text",
+        "label"
+      ],
+      "cache_files": [
+        {
+          "filename": "jmteb-train.arrow",
+          "sha256": "c067069bac034baaba706b01431601e12553b59f3dbbdc9cdbf6fd3eb26faca9"
+        }
+      ],
+      "ordered_input_sha256": "62a8a5dd90c0239bca3776697f134fc5e1fb07a5b8c62ce384612aa9fdafbfbf"
+    },
+    "val": {
+      "hf_repo": "sbintuitions/JMTEB",
+      "hf_revision": "6064d6d00e3eccca0f9673621022b409f79d1a18",
+      "hf_name": "sib200_japanese_classification",
+      "hf_split": "validation",
+      "num_rows": 99,
+      "columns": [
+        "id",
+        "text",
+        "label"
+      ],
+      "cache_files": [
+        {
+          "filename": "jmteb-validation.arrow",
+          "sha256": "c3476d959403c069f360beb285885bb254917c70f67831e62f5cb42e95f8ba64"
+        }
+      ],
+      "ordered_input_sha256": "71b158ae8d03fbbac057c1100b8ad9f695cdfdf210deed9a267b8a9a7a81ff41"
+    },
+    "test": {
+      "hf_repo": "sbintuitions/JMTEB",
+      "hf_revision": "6064d6d00e3eccca0f9673621022b409f79d1a18",
+      "hf_name": "sib200_japanese_classification",
+      "hf_split": "test",
+      "num_rows": 204,
+      "columns": [
+        "id",
+        "text",
+        "label"
+      ],
+      "cache_files": [
+        {
+          "filename": "jmteb-test.arrow",
+          "sha256": "99232f62d36c04783b776238ee194934c4f674a95b79b0e52e3b5b3db83867b1"
+        }
+      ],
+      "ordered_input_sha256": "c5fed44d789e8a586808929b60498c5d05514fcb344bc12653eec5094f091337"
+    }
+  },
+  "bundle_manifest_sha256": "aefcf470b5405f6de68b91659f2747f78fbbe5b7037c862ea93c7b367f869e67",
+  "hf_dataset_revision": "6064d6d00e3eccca0f9673621022b409f79d1a18",
+  "profile": "unbounded",
+  "infer_dtype": "bf16",
+  "note": "",
+  "completed_at": "2026-12-08T21:15:16+0000"
+}

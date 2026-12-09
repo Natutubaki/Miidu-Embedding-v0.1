@@ -1,0 +1,149 @@
+{
+  "task_name": "jacwir_retrieval",
+  "category": "Retrieval",
+  "provenance_layer": "non_wiki_17",
+  "metric_name": "ndcg@10",
+  "metric_value": 0.7009491846930356,
+  "details": {
+    "optimal_distance_metric": "cosine_similarity",
+    "val_scores": {
+      "cosine_similarity": {
+        "accuracy@1": 0.563,
+        "accuracy@3": 0.694,
+        "accuracy@5": 0.74,
+        "accuracy@10": 0.79,
+        "accuracy@20": 0.84,
+        "accuracy@30": 0.863,
+        "accuracy@50": 0.887,
+        "ndcg@10": 0.6747728620225876,
+        "mrr@50": 0.6429900241493477
+      },
+      "dot_score": {
+        "accuracy@1": 0.563,
+        "accuracy@3": 0.694,
+        "accuracy@5": 0.74,
+        "accuracy@10": 0.79,
+        "accuracy@20": 0.84,
+        "accuracy@30": 0.863,
+        "accuracy@50": 0.887,
+        "ndcg@10": 0.6747728620225876,
+        "mrr@50": 0.6429900241493477
+      },
+      "euclidean_distance": {
+        "accuracy@1": 0.563,
+        "accuracy@3": 0.694,
+        "accuracy@5": 0.74,
+        "accuracy@10": 0.79,
+        "accuracy@20": 0.84,
+        "accuracy@30": 0.863,
+        "accuracy@50": 0.887,
+        "ndcg@10": 0.6747728620225876,
+        "mrr@50": 0.6429900241493477
+      }
+    },
+    "test_scores": {
+      "cosine_similarity": {
+        "accuracy@1": 0.58675,
+        "accuracy@3": 0.721,
+        "accuracy@5": 0.7645,
+        "accuracy@10": 0.81475,
+        "accuracy@20": 0.85175,
+        "accuracy@30": 0.86975,
+        "accuracy@50": 0.8955,
+        "ndcg@10": 0.7009491846930356,
+        "mrr@50": 0.6685395574910937
+      }
+    }
+  },
+  "elapsed_sec": 785.313,
+  "encode_stats": {
+    "calls": 3,
+    "cache_hits": 0,
+    "cache_misses": 3,
+    "shards_reused": 0,
+    "shards_computed": 8,
+    "total_texts": 518107,
+    "empty_texts": 0,
+    "truncated_texts": 0,
+    "long_query_trunc1024_count": 0,
+    "short_count": 518107,
+    "long_count": 0,
+    "max_raw_bytes": 735,
+    "sum_raw_bytes": 253299572,
+    "sum_consumed_bytes": 253299572,
+    "max_chunk_count": 0,
+    "route_counts": {
+      "short_sym": 0,
+      "short_query": 5000,
+      "short_doc": 513107,
+      "long_w_long": 0
+    },
+    "modes_seen": {
+      "sym": 0,
+      "query": 5000,
+      "doc": 513107
+    }
+  },
+  "splits_provenance": {
+    "val_query": {
+      "hf_repo": "sbintuitions/JMTEB",
+      "hf_revision": "6064d6d00e3eccca0f9673621022b409f79d1a18",
+      "hf_name": "jacwir-retrieval-query",
+      "hf_split": "validation",
+      "num_rows": 1000,
+      "columns": [
+        "query",
+        "relevant_docs"
+      ],
+      "cache_files": [
+        {
+          "filename": "jmteb-validation.arrow",
+          "sha256": "58b88ae1748e49199933ef3f66e80966e8574f197ccd7c127c259658b5b17eca"
+        }
+      ],
+      "ordered_input_sha256": "3e781fe5e19777e160e1cec91e63e4272c2b85520c38290364c109e52a933385"
+    },
+    "test_query": {
+      "hf_repo": "sbintuitions/JMTEB",
+      "hf_revision": "6064d6d00e3eccca0f9673621022b409f79d1a18",
+      "hf_name": "jacwir-retrieval-query",
+      "hf_split": "test",
+      "num_rows": 4000,
+      "columns": [
+        "query",
+        "relevant_docs"
+      ],
+      "cache_files": [
+        {
+          "filename": "jmteb-test.arrow",
+          "sha256": "1b942b1a407f23012dcf6b654ed40e9e5d556a1728d0e65a86f9b324a42738a1"
+        }
+      ],
+      "ordered_input_sha256": "405eeb58f964516d2253fff1b90db2ec3ad0c10792b7793329dfbde123f0708b"
+    },
+    "doc": {
+      "hf_repo": "sbintuitions/JMTEB",
+      "hf_revision": "6064d6d00e3eccca0f9673621022b409f79d1a18",
+      "hf_name": "jacwir-retrieval-corpus",
+      "hf_split": "corpus",
+      "num_rows": 513107,
+      "columns": [
+        "docid",
+        "text"
+      ],
+      "cache_files": [
+        {
+          "filename": "jmteb-corpus.arrow",
+          "sha256": "139ea4b57dd5e4b29372f0ac79e5e718be78d722b5d32a75e906931fa8956509"
+        }
+      ],
+      "ordered_input_sha256": "b2356e3846af745c2cca7d16ea0f4e98bf7ebf67d707e46733091c10fe89ed26"
+    }
+  },
+  "bundle_manifest_sha256": "aefcf470b5405f6de68b91659f2747f78fbbe5b7037c862ea93c7b367f869e67",
+  "hf_dataset_revision": "6064d6d00e3eccca0f9673621022b409f79d1a18",
+  "profile": "unbounded",
+  "infer_dtype": "bf16",
+  "note": "",
+  "completed_at": "2026-12-08T23:22:29+0000"
+}

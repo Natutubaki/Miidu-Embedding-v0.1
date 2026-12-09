@@ -1,0 +1,123 @@
+{
+  "task_name": "massive_scenario_classification",
+  "category": "Classification",
+  "provenance_layer": "non_wiki_17",
+  "metric_name": "macro_f1",
+  "metric_value": 0.8781483814773867,
+  "details": {
+    "optimal_classifier_name": "logreg",
+    "val_scores": {
+      "knn_cosine_k_2": {
+        "accuracy": 0.8460403344810624,
+        "macro_f1": 0.8382710783079635
+      },
+      "logreg": {
+        "accuracy": 0.88293162813576,
+        "macro_f1": 0.8740490451880617
+      }
+    },
+    "test_scores": {
+      "logreg": {
+        "accuracy": 0.8813046402151984,
+        "macro_f1": 0.8781483814773867
+      }
+    }
+  },
+  "elapsed_sec": 33.939,
+  "encode_stats": {
+    "calls": 3,
+    "cache_hits": 0,
+    "cache_misses": 3,
+    "shards_reused": 0,
+    "shards_computed": 3,
+    "total_texts": 16521,
+    "empty_texts": 0,
+    "truncated_texts": 0,
+    "long_query_trunc1024_count": 0,
+    "short_count": 16521,
+    "long_count": 0,
+    "max_raw_bytes": 396,
+    "sum_raw_bytes": 747235,
+    "sum_consumed_bytes": 747235,
+    "max_chunk_count": 0,
+    "route_counts": {
+      "short_sym": 16521,
+      "short_query": 0,
+      "short_doc": 0,
+      "long_w_long": 0
+    },
+    "modes_seen": {
+      "sym": 16521,
+      "query": 0,
+      "doc": 0
+    }
+  },
+  "splits_provenance": {
+    "train": {
+      "hf_repo": "sbintuitions/JMTEB",
+      "hf_revision": "6064d6d00e3eccca0f9673621022b409f79d1a18",
+      "hf_name": "massive_scenario_classification",
+      "hf_split": "train",
+      "num_rows": 11514,
+      "columns": [
+        "id",
+        "label",
+        "label_text",
+        "text"
+      ],
+      "cache_files": [
+        {
+          "filename": "jmteb-train.arrow",
+          "sha256": "fcf3dbabc89c2c744bd311b25ca5924c0a9ced3ba4c86295c21e654812afdbbb"
+        }
+      ],
+      "ordered_input_sha256": "aa2c404187403c440fbbfba0521bf6a6e72ac43dfc9b078ad7f1d8eea51dc1e1"
+    },
+    "val": {
+      "hf_repo": "sbintuitions/JMTEB",
+      "hf_revision": "6064d6d00e3eccca0f9673621022b409f79d1a18",
+      "hf_name": "massive_scenario_classification",
+      "hf_split": "validation",
+      "num_rows": 2033,
+      "columns": [
+        "id",
+        "label",
+        "label_text",
+        "text"
+      ],
+      "cache_files": [
+        {
+          "filename": "jmteb-validation.arrow",
+          "sha256": "d4475f1455133ce3ba5f0f9aa2961170e52861e2a1abdeab4ba19640916f33ec"
+        }
+      ],
+      "ordered_input_sha256": "85a9226ddffd2ec11622ce89891836054c9cba09129aa3b469186214157ef268"
+    },
+    "test": {
+      "hf_repo": "sbintuitions/JMTEB",
+      "hf_revision": "6064d6d00e3eccca0f9673621022b409f79d1a18",
+      "hf_name": "massive_scenario_classification",
+      "hf_split": "test",
+      "num_rows": 2974,
+      "columns": [
+        "id",
+        "label",
+        "label_text",
+        "text"
+      ],
+      "cache_files": [
+        {
+          "filename": "jmteb-test.arrow",
+          "sha256": "39c708a99b43f12f7f5ba929150ce0e1d5b51747c301d84674c8186514c69f72"
+        }
+      ],
+      "ordered_input_sha256": "df58eadae373d78c0b5d70d2fb9d4d6b144b417c21b951bf3a8411e385a3148e"
+    }
+  },
+  "bundle_manifest_sha256": "aefcf470b5405f6de68b91659f2747f78fbbe5b7037c862ea93c7b367f869e67",
+  "hf_dataset_revision": "6064d6d00e3eccca0f9673621022b409f79d1a18",
+  "profile": "unbounded",
+  "infer_dtype": "bf16",
+  "note": "",
+  "completed_at": "2026-12-08T21:47:30+0000"
+}

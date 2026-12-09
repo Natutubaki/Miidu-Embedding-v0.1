@@ -1,0 +1,82 @@
+# Miidu-Embedding-v0.1 Training Configuration
+
+model:
+  name: Miidu-Embedding-v0.1
+  embedding_dim: 768
+  total_saved_parameters: 26385921
+  strictly_table_free: true
+  nn_embedding_count: 0
+  use_byte_table: false
+
+teacher:
+  model_id: google/embeddinggemma-2
+  truncation_verified_zero: true
+  max_effective_tokens_observed: 4048
+
+components:
+  kaname:
+    role: base_encoder
+    parameters: 15303168
+    training_rows: 1500160
+    unique_parents: 303009
+    unique_groups: 157939
+
+  saguru:
+    role: short_retrieval_lora
+    parameters: 1438720
+    script: training/scripts/train_saguru.py
+    architecture: role_specific_lora
+    lora_rank: 16
+    modes: [query, doc]
+    kaname_frozen: true
+    updates: 311
+    pairs_presented: 19904
+    data_mix:
+      wiki_ratio: 0.50
+      non_wiki_ratio: 0.50
+    short_byte_limit: 1024
+    symmetric_route_parity: bit_exact
+
+  tabanu_stage1:
+    role: long_document_wrapper_pretrain
+    parameters: 9644033
+    script: training/scripts/train_tabanu_stage1.py
+    pack_mode: fixed_1024
+    wrapper_variant: W_res
+    interface_mode: I_vec1
+    wrapper_layers: 3
+    kaname_frozen: true
+    training_documents:
+      wiki_long_main: 38080
+      non_wiki_long_main: 38400
+      total_frozen_chunk_docs: 76480
+      non_wiki_length_buckets:
+        L2: 15360
+        L3: 13440
+        L4_L5: 9600
+
+  tabanu_stage2:
+    role: long_document_wrapper_retrieval
+    script: training/scripts/train_tabanu_stage2.py
+    init_from: tabanu_stage1
+    short_partner: saguru
+    long_query_rule: w_long
+    short_route_mode: aligned
+    training_pairs:
+      wiki_long_q2d: 20480
+      non_wiki_long_q2d: 20480
+      total_long_q2d: 40960
+
+data_governance:
+  non_wiki_overlap_audit: passed_zero_overlap_across_14_checks_x_6_rules
+  eval_group_id_leakage: 0
+  wiki_inherited_overlap_note: "Inherited Wikipedia training assets were not exhaustively deduplicated against Wikipedia-derived JMTEB tasks."
+
+training_time_rtx5070_seconds:
+  kaname: 13696.98
+  saguru: 202.38
+  tabanu_frozen_chunk_cache: 462.94
+  tabanu_stage1: 105.94
+  tabanu_stage2: 357.92
+  total_training_only: 14363.22
+  total_with_chunk_cache: 14826.16

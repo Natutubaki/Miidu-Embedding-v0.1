@@ -1,0 +1,151 @@
+{
+  "task_name": "nlp_journal_title_intro",
+  "category": "Retrieval",
+  "provenance_layer": "non_wiki_17",
+  "metric_name": "ndcg@10",
+  "metric_value": 0.8384645992393204,
+  "details": {
+    "optimal_distance_metric": "cosine_similarity",
+    "val_scores": {
+      "cosine_similarity": {
+        "accuracy@1": 0.7480314960629921,
+        "accuracy@3": 0.8740157480314961,
+        "accuracy@5": 0.9448818897637795,
+        "accuracy@10": 0.984251968503937,
+        "accuracy@20": 0.9921259842519685,
+        "accuracy@30": 0.9921259842519685,
+        "accuracy@50": 0.9921259842519685,
+        "ndcg@10": 0.8646168923551713,
+        "mrr@50": 0.8269937848678006
+      },
+      "dot_score": {
+        "accuracy@1": 0.7480314960629921,
+        "accuracy@3": 0.8740157480314961,
+        "accuracy@5": 0.9448818897637795,
+        "accuracy@10": 0.984251968503937,
+        "accuracy@20": 0.9921259842519685,
+        "accuracy@30": 0.9921259842519685,
+        "accuracy@50": 0.9921259842519685,
+        "ndcg@10": 0.8646168923551713,
+        "mrr@50": 0.8269937848678006
+      },
+      "euclidean_distance": {
+        "accuracy@1": 0.7480314960629921,
+        "accuracy@3": 0.8740157480314961,
+        "accuracy@5": 0.9448818897637795,
+        "accuracy@10": 0.984251968503937,
+        "accuracy@20": 0.9921259842519685,
+        "accuracy@30": 0.9921259842519685,
+        "accuracy@50": 0.9921259842519685,
+        "ndcg@10": 0.8646168923551713,
+        "mrr@50": 0.8269937848678006
+      }
+    },
+    "test_scores": {
+      "cosine_similarity": {
+        "accuracy@1": 0.7137254901960784,
+        "accuracy@3": 0.884313725490196,
+        "accuracy@5": 0.9254901960784314,
+        "accuracy@10": 0.9490196078431372,
+        "accuracy@20": 0.9745098039215686,
+        "accuracy@30": 0.9862745098039216,
+        "accuracy@50": 0.9882352941176471,
+        "ndcg@10": 0.8384645992393204,
+        "mrr@50": 0.8044982967639425
+      }
+    }
+  },
+  "elapsed_sec": 20.332,
+  "encode_stats": {
+    "calls": 3,
+    "cache_hits": 0,
+    "cache_misses": 3,
+    "shards_reused": 0,
+    "shards_computed": 3,
+    "total_texts": 1274,
+    "empty_texts": 0,
+    "truncated_texts": 0,
+    "long_query_trunc1024_count": 0,
+    "short_count": 640,
+    "long_count": 634,
+    "max_raw_bytes": 25341,
+    "sum_raw_bytes": 3510277,
+    "sum_consumed_bytes": 3510277,
+    "max_chunk_count": 25,
+    "route_counts": {
+      "short_sym": 0,
+      "short_query": 637,
+      "short_doc": 3,
+      "long_w_long": 634
+    },
+    "modes_seen": {
+      "sym": 0,
+      "query": 637,
+      "doc": 637
+    }
+  },
+  "splits_provenance": {
+    "val_query": {
+      "hf_repo": "sbintuitions/JMTEB",
+      "hf_revision": "6064d6d00e3eccca0f9673621022b409f79d1a18",
+      "hf_name": "nlp_journal_title_intro-query",
+      "hf_split": "validation",
+      "num_rows": 127,
+      "columns": [
+        "qid",
+        "query",
+        "relevant_docs"
+      ],
+      "cache_files": [
+        {
+          "filename": "jmteb-validation.arrow",
+          "sha256": "440a9bd3ed3574dbc150ecf0531543b6ae975f7975c206340447e222751919c6"
+        }
+      ],
+      "ordered_input_sha256": "59620efe566a3fa0f7675c9cff24c7bf504bb366210f2f07c6b0b7d439849b26"
+    },
+    "test_query": {
+      "hf_repo": "sbintuitions/JMTEB",
+      "hf_revision": "6064d6d00e3eccca0f9673621022b409f79d1a18",
+      "hf_name": "nlp_journal_title_intro-query",
+      "hf_split": "test",
+      "num_rows": 510,
+      "columns": [
+        "qid",
+        "query",
+        "relevant_docs"
+      ],
+      "cache_files": [
+        {
+          "filename": "jmteb-test.arrow",
+          "sha256": "b55b9e2ae8b98c44a0b8593eb6b242ffe18aeaf32f160e73cd085489cbb60a2d"
+        }
+      ],
+      "ordered_input_sha256": "0d11cf8ca1be737de937345f93f799b5a074a4d496db42f0312f2ddbd5dc2097"
+    },
+    "doc": {
+      "hf_repo": "sbintuitions/JMTEB",
+      "hf_revision": "6064d6d00e3eccca0f9673621022b409f79d1a18",
+      "hf_name": "nlp_journal_title_intro-corpus",
+      "hf_split": "corpus",
+      "num_rows": 637,
+      "columns": [
+        "docid",
+        "text"
+      ],
+      "cache_files": [
+        {
+          "filename": "jmteb-corpus.arrow",
+          "sha256": "e710da88562e05d7d0b0c4697fe86785da02089d2585bdba2bb7bf9bff40bcb4"
+        }
+      ],
+      "ordered_input_sha256": "4b875c4f4136ca4f43142b8edf81f35518fe45ad70b0472a318c8423acb2f40b"
+    }
+  },
+  "bundle_manifest_sha256": "aefcf470b5405f6de68b91659f2747f78fbbe5b7037c862ea93c7b367f869e67",
+  "hf_dataset_revision": "6064d6d00e3eccca0f9673621022b409f79d1a18",
+  "profile": "unbounded",
+  "infer_dtype": "bf16",
+  "note": "",
+  "completed_at": "2026-12-08T21:15:55+0000"
+}

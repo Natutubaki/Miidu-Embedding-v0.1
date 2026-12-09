@@ -1,0 +1,149 @@
+{
+  "task_name": "mintaka_retrieval",
+  "category": "Retrieval",
+  "provenance_layer": "wiki_related_9",
+  "metric_name": "ndcg@10",
+  "metric_value": 0.3220497515534925,
+  "details": {
+    "optimal_distance_metric": "cosine_similarity",
+    "val_scores": {
+      "cosine_similarity": {
+        "accuracy@1": 0.11889321227842628,
+        "accuracy@3": 0.18244703847816687,
+        "accuracy@5": 0.21746649373108518,
+        "accuracy@10": 0.27367055771725035,
+        "accuracy@20": 0.3320363164721141,
+        "accuracy@30": 0.3718115002161695,
+        "accuracy@50": 0.4210981409424989,
+        "ndcg@10": 0.3220497515534925,
+        "mrr@50": 0.16860556826528597
+      },
+      "dot_score": {
+        "accuracy@1": 0.11889321227842628,
+        "accuracy@3": 0.18244703847816687,
+        "accuracy@5": 0.21746649373108518,
+        "accuracy@10": 0.27367055771725035,
+        "accuracy@20": 0.3320363164721141,
+        "accuracy@30": 0.3718115002161695,
+        "accuracy@50": 0.4210981409424989,
+        "ndcg@10": 0.3220497515534925,
+        "mrr@50": 0.16860556826528597
+      },
+      "euclidean_distance": {
+        "accuracy@1": 0.11889321227842628,
+        "accuracy@3": 0.18244703847816687,
+        "accuracy@5": 0.21746649373108518,
+        "accuracy@10": 0.27367055771725035,
+        "accuracy@20": 0.3320363164721141,
+        "accuracy@30": 0.3718115002161695,
+        "accuracy@50": 0.4210981409424989,
+        "ndcg@10": 0.3220497515534925,
+        "mrr@50": 0.16860279686173638
+      }
+    },
+    "test_scores": {
+      "cosine_similarity": {
+        "accuracy@1": 0.11889321227842628,
+        "accuracy@3": 0.18244703847816687,
+        "accuracy@5": 0.21746649373108518,
+        "accuracy@10": 0.27367055771725035,
+        "accuracy@20": 0.3320363164721141,
+        "accuracy@30": 0.3718115002161695,
+        "accuracy@50": 0.4210981409424989,
+        "ndcg@10": 0.3220497515534925,
+        "mrr@50": 0.16860556826528597
+      }
+    }
+  },
+  "elapsed_sec": 43.289,
+  "encode_stats": {
+    "calls": 3,
+    "cache_hits": 0,
+    "cache_misses": 3,
+    "shards_reused": 0,
+    "shards_computed": 3,
+    "total_texts": 6939,
+    "empty_texts": 0,
+    "truncated_texts": 0,
+    "long_query_trunc1024_count": 0,
+    "short_count": 6939,
+    "long_count": 0,
+    "max_raw_bytes": 200,
+    "sum_raw_bytes": 450088,
+    "sum_consumed_bytes": 450088,
+    "max_chunk_count": 0,
+    "route_counts": {
+      "short_sym": 0,
+      "short_query": 4626,
+      "short_doc": 2313,
+      "long_w_long": 0
+    },
+    "modes_seen": {
+      "sym": 0,
+      "query": 4626,
+      "doc": 2313
+    }
+  },
+  "splits_provenance": {
+    "val_query": {
+      "hf_repo": "sbintuitions/JMTEB",
+      "hf_revision": "6064d6d00e3eccca0f9673621022b409f79d1a18",
+      "hf_name": "mintaka-retrieval-query",
+      "hf_split": "validation",
+      "num_rows": 2313,
+      "columns": [
+        "query",
+        "relevant_docs"
+      ],
+      "cache_files": [
+        {
+          "filename": "jmteb-validation.arrow",
+          "sha256": "011a808418f944887b37104ac0a26a18ba760915534d2f9ae6dc6238a52bedc4"
+        }
+      ],
+      "ordered_input_sha256": "cedaf63ec65ed0971e8fdd6b39a93a067f2de9ca0bec7db7519502ce1da3fb43"
+    },
+    "test_query": {
+      "hf_repo": "sbintuitions/JMTEB",
+      "hf_revision": "6064d6d00e3eccca0f9673621022b409f79d1a18",
+      "hf_name": "mintaka-retrieval-query",
+      "hf_split": "test",
+      "num_rows": 2313,
+      "columns": [
+        "query",
+        "relevant_docs"
+      ],
+      "cache_files": [
+        {
+          "filename": "jmteb-test.arrow",
+          "sha256": "011a808418f944887b37104ac0a26a18ba760915534d2f9ae6dc6238a52bedc4"
+        }
+      ],
+      "ordered_input_sha256": "cedaf63ec65ed0971e8fdd6b39a93a067f2de9ca0bec7db7519502ce1da3fb43"
+    },
+    "doc": {
+      "hf_repo": "sbintuitions/JMTEB",
+      "hf_revision": "6064d6d00e3eccca0f9673621022b409f79d1a18",
+      "hf_name": "mintaka-retrieval-corpus",
+      "hf_split": "corpus",
+      "num_rows": 2313,
+      "columns": [
+        "docid",
+        "text"
+      ],
+      "cache_files": [
+        {
+          "filename": "jmteb-corpus.arrow",
+          "sha256": "64ef43bb7626259bce94b37164b634a65ab1cb340819c4e96d6c34b18ecdbeee"
+        }
+      ],
+      "ordered_input_sha256": "66f9d0722e200eddb94eeca2fc55823a3b3c011ea5eb60e5395030acb0c40339"
+    }
+  },
+  "bundle_manifest_sha256": "aefcf470b5405f6de68b91659f2747f78fbbe5b7037c862ea93c7b367f869e67",
+  "hf_dataset_revision": "6064d6d00e3eccca0f9673621022b409f79d1a18",
+  "profile": "unbounded",
+  "infer_dtype": "bf16",
+  "note": "Official JMTEB specification: validation split == test split",
+  "completed_at": "2026-12-08T21:25:10+0000"
+}

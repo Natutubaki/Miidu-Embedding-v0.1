@@ -1,0 +1,123 @@
+{
+  "task_name": "amazon_review_classification",
+  "category": "Classification",
+  "provenance_layer": "non_wiki_17",
+  "metric_name": "macro_f1",
+  "metric_value": 0.518161388429976,
+  "details": {
+    "optimal_classifier_name": "logreg",
+    "val_scores": {
+      "knn_cosine_k_2": {
+        "accuracy": 0.412,
+        "macro_f1": 0.40383746333774856
+      },
+      "logreg": {
+        "accuracy": 0.5374,
+        "macro_f1": 0.5302372974753627
+      }
+    },
+    "test_scores": {
+      "logreg": {
+        "accuracy": 0.5236,
+        "macro_f1": 0.518161388429976
+      }
+    }
+  },
+  "elapsed_sec": 282.806,
+  "encode_stats": {
+    "calls": 3,
+    "cache_hits": 0,
+    "cache_misses": 3,
+    "shards_reused": 0,
+    "shards_computed": 4,
+    "total_texts": 210000,
+    "empty_texts": 0,
+    "truncated_texts": 0,
+    "long_query_trunc1024_count": 0,
+    "short_count": 204390,
+    "long_count": 5610,
+    "max_raw_bytes": 4126,
+    "sum_raw_bytes": 68301112,
+    "sum_consumed_bytes": 68301112,
+    "max_chunk_count": 5,
+    "route_counts": {
+      "short_sym": 204390,
+      "short_query": 0,
+      "short_doc": 0,
+      "long_w_long": 5610
+    },
+    "modes_seen": {
+      "sym": 210000,
+      "query": 0,
+      "doc": 0
+    }
+  },
+  "splits_provenance": {
+    "train": {
+      "hf_repo": "sbintuitions/JMTEB",
+      "hf_revision": "6064d6d00e3eccca0f9673621022b409f79d1a18",
+      "hf_name": "amazon_review_classification",
+      "hf_split": "train",
+      "num_rows": 200000,
+      "columns": [
+        "id",
+        "text",
+        "label",
+        "label_text"
+      ],
+      "cache_files": [
+        {
+          "filename": "jmteb-train.arrow",
+          "sha256": "25d17a72fb03029f55a2e6d2eca3f1783011a23e536b7db11be3686bef278af9"
+        }
+      ],
+      "ordered_input_sha256": "da5b2015ace307efe18c023e342a6bf2c7e1a17905024a88d6a11f2011d5256d"
+    },
+    "val": {
+      "hf_repo": "sbintuitions/JMTEB",
+      "hf_revision": "6064d6d00e3eccca0f9673621022b409f79d1a18",
+      "hf_name": "amazon_review_classification",
+      "hf_split": "validation",
+      "num_rows": 5000,
+      "columns": [
+        "id",
+        "text",
+        "label",
+        "label_text"
+      ],
+      "cache_files": [
+        {
+          "filename": "jmteb-validation.arrow",
+          "sha256": "eda9cff8a7b1a25413856218215eea74780e2c7b07b758ed234230ef0c269419"
+        }
+      ],
+      "ordered_input_sha256": "165ca0913e8c7abb05f62e34977722a26cbf16698afa7903eef6cc40caac4c49"
+    },
+    "test": {
+      "hf_repo": "sbintuitions/JMTEB",
+      "hf_revision": "6064d6d00e3eccca0f9673621022b409f79d1a18",
+      "hf_name": "amazon_review_classification",
+      "hf_split": "test",
+      "num_rows": 5000,
+      "columns": [
+        "id",
+        "text",
+        "label",
+        "label_text"
+      ],
+      "cache_files": [
+        {
+          "filename": "jmteb-test.arrow",
+          "sha256": "44cad4e63ddd2fd88572055ca28eebb3c66dbcd29606de440f841229630d0474"
+        }
+      ],
+      "ordered_input_sha256": "4aced3ea107b3fe548b2b9035544104d2879a7fa15f8d1a1a03b4042c7868d79"
+    }
+  },
+  "bundle_manifest_sha256": "aefcf470b5405f6de68b91659f2747f78fbbe5b7037c862ea93c7b367f869e67",
+  "hf_dataset_revision": "6064d6d00e3eccca0f9673621022b409f79d1a18",
+  "profile": "unbounded",
+  "infer_dtype": "bf16",
+  "note": "",
+  "completed_at": "2026-12-08T22:59:21+0000"
+}

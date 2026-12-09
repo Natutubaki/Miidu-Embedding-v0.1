@@ -1,0 +1,987 @@
+{
+  "schema_version": 1,
+  "run_id": "phase27_diag_jmteb26_colab_a",
+  "status": "complete",
+  "model_id": "P27_Full_s22",
+  "seed": 22,
+  "profile": "unbounded",
+  "infer_dtype": "bf16",
+  "bundle_manifest_sha256": "aefcf470b5405f6de68b91659f2747f78fbbe5b7037c862ea93c7b367f869e67",
+  "hf_repo": "sbintuitions/JMTEB",
+  "hf_dataset_revision": "6064d6d00e3eccca0f9673621022b409f79d1a18",
+  "jmteb_evaluator": {
+    "repo_dir": "/content/JMTEB",
+    "commit": "2ff5affa1c88dd4e29537802b4d74b0910f76261",
+    "git_diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "dirty": false
+  },
+  "completed_tasks": 26,
+  "expected_tasks": 26,
+  "missing_tasks": [],
+  "task_macro_average_26": 0.6752134893856204,
+  "category_macro_average_5": 0.6751553309442297,
+  "category_averages": {
+    "STS": 0.8070047071959972,
+    "Clustering": 0.4667868890733054,
+    "Classification": 0.6753778007000488,
+    "Retrieval": 0.6701249371887228,
+    "Reranking": 0.7564823205630745
+  },
+  "provenance_layers": {
+    "non_wiki_17": {
+      "completed": 17,
+      "expected": 17,
+      "mean": 0.745295028106327
+    },
+    "wiki_related_9": {
+      "completed": 9,
+      "expected": 9,
+      "mean": 0.5428372495798413
+    }
+  },
+  "throughput_summary": {
+    "total_elapsed_sec": 8589.77,
+    "total_texts": 1999642,
+    "total_consumed_bytes": 2591393271,
+    "items_per_sec": 232.79,
+    "mb_per_sec": 0.288
+  },
+  "tasks": {
+    "sib200_japanese_clustering": {
+      "category": "Clustering",
+      "provenance_layer": "wiki_related_9",
+      "metric_name": "v_measure_score",
+      "metric_value": 0.3629390563437127,
+      "elapsed_sec": 13.165,
+      "encode_stats": {
+        "calls": 2,
+        "cache_hits": 0,
+        "cache_misses": 2,
+        "shards_reused": 0,
+        "shards_computed": 2,
+        "total_texts": 303,
+        "empty_texts": 0,
+        "truncated_texts": 0,
+        "long_query_trunc1024_count": 0,
+        "short_count": 303,
+        "long_count": 0,
+        "max_raw_bytes": 407,
+        "sum_raw_bytes": 49032,
+        "sum_consumed_bytes": 49032,
+        "max_chunk_count": 0,
+        "route_counts": {
+          "short_sym": 303,
+          "short_query": 0,
+          "short_doc": 0,
+          "long_w_long": 0
+        },
+        "modes_seen": {
+          "sym": 303,
+          "query": 0,
+          "doc": 0
+        }
+      },
+      "note": ""
+    },
+    "sib200_japanese_classification": {
+      "category": "Classification",
+      "provenance_layer": "wiki_related_9",
+      "metric_name": "macro_f1",
+      "metric_value": 0.793160588727091,
+      "elapsed_sec": 10.164,
+      "encode_stats": {
+        "calls": 3,
+        "cache_hits": 0,
+        "cache_misses": 3,
+        "shards_reused": 0,
+        "shards_computed": 3,
+        "total_texts": 1004,
+        "empty_texts": 0,
+        "truncated_texts": 0,
+        "long_query_trunc1024_count": 0,
+        "short_count": 1004,
+        "long_count": 0,
+        "max_raw_bytes": 407,
+        "sum_raw_bytes": 166616,
+        "sum_consumed_bytes": 166616,
+        "max_chunk_count": 0,
+        "route_counts": {
+          "short_sym": 1004,
+          "short_query": 0,
+          "short_doc": 0,
+          "long_w_long": 0
+        },
+        "modes_seen": {
+          "sym": 1004,
+          "query": 0,
+          "doc": 0
+        }
+      },
+      "note": ""
+    },
+    "nlp_journal_title_abs": {
+      "category": "Retrieval",
+      "provenance_layer": "non_wiki_17",
+      "metric_name": "ndcg@10",
+      "metric_value": 0.8684527538399011,
+      "elapsed_sec": 17.917,
+      "encode_stats": {
+        "calls": 3,
+        "cache_hits": 0,
+        "cache_misses": 3,
+        "shards_reused": 0,
+        "shards_computed": 3,
+        "total_texts": 1274,
+        "empty_texts": 0,
+        "truncated_texts": 0,
+        "long_query_trunc1024_count": 0,
+        "short_count": 803,
+        "long_count": 471,
+        "max_raw_bytes": 3608,
+        "sum_raw_bytes": 875945,
+        "sum_consumed_bytes": 875945,
+        "max_chunk_count": 4,
+        "route_counts": {
+          "short_sym": 0,
+          "short_query": 637,
+          "short_doc": 166,
+          "long_w_long": 471
+        },
+        "modes_seen": {
+          "sym": 0,
+          "query": 637,
+          "doc": 637
+        }
+      },
+      "note": ""
+    },
+    "nlp_journal_title_intro": {
+      "category": "Retrieval",
+      "provenance_layer": "non_wiki_17",
+      "metric_name": "ndcg@10",
+      "metric_value": 0.8384645992393204,
+      "elapsed_sec": 20.332,
+      "encode_stats": {
+        "calls": 3,
+        "cache_hits": 0,
+        "cache_misses": 3,
+        "shards_reused": 0,
+        "shards_computed": 3,
+        "total_texts": 1274,
+        "empty_texts": 0,
+        "truncated_texts": 0,
+        "long_query_trunc1024_count": 0,
+        "short_count": 640,
+        "long_count": 634,
+        "max_raw_bytes": 25341,
+        "sum_raw_bytes": 3510277,
+        "sum_consumed_bytes": 3510277,
+        "max_chunk_count": 25,
+        "route_counts": {
+          "short_sym": 0,
+          "short_query": 637,
+          "short_doc": 3,
+          "long_w_long": 634
+        },
+        "modes_seen": {
+          "sym": 0,
+          "query": 637,
+          "doc": 637
+        }
+      },
+      "note": ""
+    },
+    "nlp_journal_abs_intro": {
+      "category": "Retrieval",
+      "provenance_layer": "non_wiki_17",
+      "metric_name": "ndcg@10",
+      "metric_value": 0.9486440198048306,
+      "elapsed_sec": 23.908,
+      "encode_stats": {
+        "calls": 3,
+        "cache_hits": 0,
+        "cache_misses": 3,
+        "shards_reused": 0,
+        "shards_computed": 3,
+        "total_texts": 1274,
+        "empty_texts": 0,
+        "truncated_texts": 0,
+        "long_query_trunc1024_count": 0,
+        "short_count": 169,
+        "long_count": 1105,
+        "max_raw_bytes": 25341,
+        "sum_raw_bytes": 4286320,
+        "sum_consumed_bytes": 4286320,
+        "max_chunk_count": 25,
+        "route_counts": {
+          "short_sym": 0,
+          "short_query": 166,
+          "short_doc": 3,
+          "long_w_long": 1105
+        },
+        "modes_seen": {
+          "sym": 0,
+          "query": 637,
+          "doc": 637
+        }
+      },
+      "note": ""
+    },
+    "nlp_journal_abs_article": {
+      "category": "Retrieval",
+      "provenance_layer": "non_wiki_17",
+      "metric_name": "ndcg@10",
+      "metric_value": 0.9433362584223924,
+      "elapsed_sec": 130.221,
+      "encode_stats": {
+        "calls": 3,
+        "cache_hits": 0,
+        "cache_misses": 3,
+        "shards_reused": 0,
+        "shards_computed": 3,
+        "total_texts": 1274,
+        "empty_texts": 0,
+        "truncated_texts": 0,
+        "long_query_trunc1024_count": 0,
+        "short_count": 166,
+        "long_count": 1108,
+        "max_raw_bytes": 164047,
+        "sum_raw_bytes": 38442726,
+        "sum_consumed_bytes": 38442726,
+        "max_chunk_count": 161,
+        "route_counts": {
+          "short_sym": 0,
+          "short_query": 166,
+          "short_doc": 0,
+          "long_w_long": 1108
+        },
+        "modes_seen": {
+          "sym": 0,
+          "query": 637,
+          "doc": 637
+        }
+      },
+      "note": ""
+    },
+    "mewsc16": {
+      "category": "Clustering",
+      "provenance_layer": "wiki_related_9",
+      "metric_name": "v_measure_score",
+      "metric_value": 0.4937387063606539,
+      "elapsed_sec": 8.109,
+      "encode_stats": {
+        "calls": 2,
+        "cache_hits": 0,
+        "cache_misses": 2,
+        "shards_reused": 0,
+        "shards_computed": 2,
+        "total_texts": 1984,
+        "empty_texts": 0,
+        "truncated_texts": 0,
+        "long_query_trunc1024_count": 0,
+        "short_count": 1984,
+        "long_count": 0,
+        "max_raw_bytes": 949,
+        "sum_raw_bytes": 511262,
+        "sum_consumed_bytes": 511262,
+        "max_chunk_count": 0,
+        "route_counts": {
+          "short_sym": 1984,
+          "short_query": 0,
+          "short_doc": 0,
+          "long_w_long": 0
+        },
+        "modes_seen": {
+          "sym": 1984,
+          "query": 0,
+          "doc": 0
+        }
+      },
+      "note": ""
+    },
+    "livedoor_news": {
+      "category": "Clustering",
+      "provenance_layer": "non_wiki_17",
+      "metric_name": "v_measure_score",
+      "metric_value": 0.5436829045155496,
+      "elapsed_sec": 36.418,
+      "encode_stats": {
+        "calls": 2,
+        "cache_hits": 0,
+        "cache_misses": 2,
+        "shards_reused": 0,
+        "shards_computed": 2,
+        "total_texts": 2213,
+        "empty_texts": 2,
+        "truncated_texts": 0,
+        "long_query_trunc1024_count": 0,
+        "short_count": 157,
+        "long_count": 2056,
+        "max_raw_bytes": 17424,
+        "sum_raw_bytes": 6722702,
+        "sum_consumed_bytes": 6722704,
+        "max_chunk_count": 18,
+        "route_counts": {
+          "short_sym": 157,
+          "short_query": 0,
+          "short_doc": 0,
+          "long_w_long": 2056
+        },
+        "modes_seen": {
+          "sym": 2213,
+          "query": 0,
+          "doc": 0
+        }
+      },
+      "note": ""
+    },
+    "jsick": {
+      "category": "STS",
+      "provenance_layer": "non_wiki_17",
+      "metric_name": "spearman",
+      "metric_value": 0.814094121093166,
+      "elapsed_sec": 11.181,
+      "encode_stats": {
+        "calls": 4,
+        "cache_hits": 0,
+        "cache_misses": 4,
+        "shards_reused": 0,
+        "shards_computed": 4,
+        "total_texts": 7942,
+        "empty_texts": 0,
+        "truncated_texts": 0,
+        "long_query_trunc1024_count": 0,
+        "short_count": 7942,
+        "long_count": 0,
+        "max_raw_bytes": 207,
+        "sum_raw_bytes": 509982,
+        "sum_consumed_bytes": 509982,
+        "max_chunk_count": 0,
+        "route_counts": {
+          "short_sym": 7942,
+          "short_query": 0,
+          "short_doc": 0,
+          "long_w_long": 0
+        },
+        "modes_seen": {
+          "sym": 7942,
+          "query": 0,
+          "doc": 0
+        }
+      },
+      "note": ""
+    },
+    "mldr_reranking": {
+      "category": "Reranking",
+      "provenance_layer": "wiki_related_9",
+      "metric_name": "ndcg@10",
+      "metric_value": 0.9594853075883367,
+      "elapsed_sec": 301.17,
+      "encode_stats": {
+        "calls": 3,
+        "cache_hits": 0,
+        "cache_misses": 3,
+        "shards_reused": 0,
+        "shards_computed": 3,
+        "total_texts": 5739,
+        "empty_texts": 0,
+        "truncated_texts": 0,
+        "long_query_trunc1024_count": 0,
+        "short_count": 393,
+        "long_count": 5346,
+        "max_raw_bytes": 280299,
+        "sum_raw_bytes": 95218710,
+        "sum_consumed_bytes": 95218710,
+        "max_chunk_count": 274,
+        "route_counts": {
+          "short_sym": 0,
+          "short_query": 393,
+          "short_doc": 0,
+          "long_w_long": 5346
+        },
+        "modes_seen": {
+          "sym": 0,
+          "query": 400,
+          "doc": 5339
+        }
+      },
+      "note": ""
+    },
+    "mintaka_retrieval": {
+      "category": "Retrieval",
+      "provenance_layer": "wiki_related_9",
+      "metric_name": "ndcg@10",
+      "metric_value": 0.3220497515534925,
+      "elapsed_sec": 43.289,
+      "encode_stats": {
+        "calls": 3,
+        "cache_hits": 0,
+        "cache_misses": 3,
+        "shards_reused": 0,
+        "shards_computed": 3,
+        "total_texts": 6939,
+        "empty_texts": 0,
+        "truncated_texts": 0,
+        "long_query_trunc1024_count": 0,
+        "short_count": 6939,
+        "long_count": 0,
+        "max_raw_bytes": 200,
+        "sum_raw_bytes": 450088,
+        "sum_consumed_bytes": 450088,
+        "max_chunk_count": 0,
+        "route_counts": {
+          "short_sym": 0,
+          "short_query": 4626,
+          "short_doc": 2313,
+          "long_w_long": 0
+        },
+        "modes_seen": {
+          "sym": 0,
+          "query": 4626,
+          "doc": 2313
+        }
+      },
+      "note": "Official JMTEB specification: validation split == test split"
+    },
+    "amazon_counterfactual_classification": {
+      "category": "Classification",
+      "provenance_layer": "non_wiki_17",
+      "metric_name": "macro_f1",
+      "metric_value": 0.5440937194923527,
+      "elapsed_sec": 14.692,
+      "encode_stats": {
+        "calls": 3,
+        "cache_hits": 0,
+        "cache_misses": 3,
+        "shards_reused": 0,
+        "shards_computed": 3,
+        "total_texts": 7000,
+        "empty_texts": 0,
+        "truncated_texts": 0,
+        "long_query_trunc1024_count": 0,
+        "short_count": 7000,
+        "long_count": 0,
+        "max_raw_bytes": 522,
+        "sum_raw_bytes": 871685,
+        "sum_consumed_bytes": 871685,
+        "max_chunk_count": 0,
+        "route_counts": {
+          "short_sym": 7000,
+          "short_query": 0,
+          "short_doc": 0,
+          "long_w_long": 0
+        },
+        "modes_seen": {
+          "sym": 7000,
+          "query": 0,
+          "doc": 0
+        }
+      },
+      "note": ""
+    },
+    "mldr_retrieval": {
+      "category": "Retrieval",
+      "provenance_layer": "wiki_related_9",
+      "metric_name": "ndcg@10",
+      "metric_value": 0.41435418731255225,
+      "elapsed_sec": 1205.238,
+      "encode_stats": {
+        "calls": 3,
+        "cache_hits": 0,
+        "cache_misses": 3,
+        "shards_reused": 0,
+        "shards_computed": 3,
+        "total_texts": 10400,
+        "empty_texts": 0,
+        "truncated_texts": 0,
+        "long_query_trunc1024_count": 0,
+        "short_count": 393,
+        "long_count": 10007,
+        "max_raw_bytes": 678631,
+        "sum_raw_bytes": 409425064,
+        "sum_consumed_bytes": 409425064,
+        "max_chunk_count": 664,
+        "route_counts": {
+          "short_sym": 0,
+          "short_query": 393,
+          "short_doc": 0,
+          "long_w_long": 10007
+        },
+        "modes_seen": {
+          "sym": 0,
+          "query": 400,
+          "doc": 10000
+        }
+      },
+      "note": ""
+    },
+    "jsts": {
+      "category": "STS",
+      "provenance_layer": "non_wiki_17",
+      "metric_name": "spearman",
+      "metric_value": 0.7999152932988283,
+      "elapsed_sec": 18.501,
+      "encode_stats": {
+        "calls": 4,
+        "cache_hits": 0,
+        "cache_misses": 4,
+        "shards_reused": 0,
+        "shards_computed": 4,
+        "total_texts": 27816,
+        "empty_texts": 0,
+        "truncated_texts": 0,
+        "long_query_trunc1024_count": 0,
+        "short_count": 27816,
+        "long_count": 0,
+        "max_raw_bytes": 385,
+        "sum_raw_bytes": 1904756,
+        "sum_consumed_bytes": 1904756,
+        "max_chunk_count": 0,
+        "route_counts": {
+          "short_sym": 27816,
+          "short_query": 0,
+          "short_doc": 0,
+          "long_w_long": 0
+        },
+        "modes_seen": {
+          "sym": 27816,
+          "query": 0,
+          "doc": 0
+        }
+      },
+      "note": "PI-authorized single-pass public JSTS evaluation; aggregate JSON only"
+    },
+    "japanese_sentiment_classification": {
+      "category": "Classification",
+      "provenance_layer": "non_wiki_17",
+      "metric_name": "macro_f1",
+      "metric_value": 0.8845063449583619,
+      "elapsed_sec": 25.64,
+      "encode_stats": {
+        "calls": 3,
+        "cache_hits": 0,
+        "cache_misses": 3,
+        "shards_reused": 0,
+        "shards_computed": 3,
+        "total_texts": 14060,
+        "empty_texts": 0,
+        "truncated_texts": 0,
+        "long_query_trunc1024_count": 0,
+        "short_count": 13478,
+        "long_count": 582,
+        "max_raw_bytes": 2886,
+        "sum_raw_bytes": 4475285,
+        "sum_consumed_bytes": 4475285,
+        "max_chunk_count": 3,
+        "route_counts": {
+          "short_sym": 13478,
+          "short_query": 0,
+          "short_doc": 0,
+          "long_w_long": 582
+        },
+        "modes_seen": {
+          "sym": 14060,
+          "query": 0,
+          "doc": 0
+        }
+      },
+      "note": ""
+    },
+    "massive_intent_classification": {
+      "category": "Classification",
+      "provenance_layer": "non_wiki_17",
+      "metric_name": "macro_f1",
+      "metric_value": 0.7204406558235232,
+      "elapsed_sec": 39.781,
+      "encode_stats": {
+        "calls": 3,
+        "cache_hits": 0,
+        "cache_misses": 3,
+        "shards_reused": 0,
+        "shards_computed": 3,
+        "total_texts": 16521,
+        "empty_texts": 0,
+        "truncated_texts": 0,
+        "long_query_trunc1024_count": 0,
+        "short_count": 16521,
+        "long_count": 0,
+        "max_raw_bytes": 396,
+        "sum_raw_bytes": 747235,
+        "sum_consumed_bytes": 747235,
+        "max_chunk_count": 0,
+        "route_counts": {
+          "short_sym": 16521,
+          "short_query": 0,
+          "short_doc": 0,
+          "long_w_long": 0
+        },
+        "modes_seen": {
+          "sym": 16521,
+          "query": 0,
+          "doc": 0
+        }
+      },
+      "note": ""
+    },
+    "massive_scenario_classification": {
+      "category": "Classification",
+      "provenance_layer": "non_wiki_17",
+      "metric_name": "macro_f1",
+      "metric_value": 0.8781483814773867,
+      "elapsed_sec": 33.939,
+      "encode_stats": {
+        "calls": 3,
+        "cache_hits": 0,
+        "cache_misses": 3,
+        "shards_reused": 0,
+        "shards_computed": 3,
+        "total_texts": 16521,
+        "empty_texts": 0,
+        "truncated_texts": 0,
+        "long_query_trunc1024_count": 0,
+        "short_count": 16521,
+        "long_count": 0,
+        "max_raw_bytes": 396,
+        "sum_raw_bytes": 747235,
+        "sum_consumed_bytes": 747235,
+        "max_chunk_count": 0,
+        "route_counts": {
+          "short_sym": 16521,
+          "short_query": 0,
+          "short_doc": 0,
+          "long_w_long": 0
+        },
+        "modes_seen": {
+          "sym": 16521,
+          "query": 0,
+          "doc": 0
+        }
+      },
+      "note": ""
+    },
+    "jagovfaqs_22k": {
+      "category": "Retrieval",
+      "provenance_layer": "non_wiki_17",
+      "metric_name": "ndcg@10",
+      "metric_value": 0.5712178832275261,
+      "elapsed_sec": 108.329,
+      "encode_stats": {
+        "calls": 3,
+        "cache_hits": 0,
+        "cache_misses": 3,
+        "shards_reused": 0,
+        "shards_computed": 3,
+        "total_texts": 29633,
+        "empty_texts": 0,
+        "truncated_texts": 0,
+        "long_query_trunc1024_count": 0,
+        "short_count": 26297,
+        "long_count": 3336,
+        "max_raw_bytes": 14640,
+        "sum_raw_bytes": 15026376,
+        "sum_consumed_bytes": 15026376,
+        "max_chunk_count": 15,
+        "route_counts": {
+          "short_sym": 0,
+          "short_query": 6801,
+          "short_doc": 19496,
+          "long_w_long": 3336
+        },
+        "modes_seen": {
+          "sym": 0,
+          "query": 6839,
+          "doc": 22794
+        }
+      },
+      "note": ""
+    },
+    "wrime_classification": {
+      "category": "Classification",
+      "provenance_layer": "non_wiki_17",
+      "metric_name": "macro_f1",
+      "metric_value": 0.3891335259916501,
+      "elapsed_sec": 47.17,
+      "encode_stats": {
+        "calls": 3,
+        "cache_hits": 0,
+        "cache_misses": 3,
+        "shards_reused": 0,
+        "shards_computed": 3,
+        "total_texts": 35000,
+        "empty_texts": 0,
+        "truncated_texts": 0,
+        "long_query_trunc1024_count": 0,
+        "short_count": 35000,
+        "long_count": 0,
+        "max_raw_bytes": 424,
+        "sum_raw_bytes": 4047654,
+        "sum_consumed_bytes": 4047654,
+        "max_chunk_count": 0,
+        "route_counts": {
+          "short_sym": 35000,
+          "short_query": 0,
+          "short_doc": 0,
+          "long_w_long": 0
+        },
+        "modes_seen": {
+          "sym": 35000,
+          "query": 0,
+          "doc": 0
+        }
+      },
+      "note": ""
+    },
+    "miracl_reranking": {
+      "category": "Reranking",
+      "provenance_layer": "wiki_related_9",
+      "metric_name": "ndcg@10",
+      "metric_value": 0.7111795751994585,
+      "elapsed_sec": 120.71,
+      "encode_stats": {
+        "calls": 3,
+        "cache_hits": 0,
+        "cache_misses": 3,
+        "shards_reused": 0,
+        "shards_computed": 3,
+        "total_texts": 39028,
+        "empty_texts": 0,
+        "truncated_texts": 0,
+        "long_query_trunc1024_count": 0,
+        "short_count": 29949,
+        "long_count": 9079,
+        "max_raw_bytes": 17860,
+        "sum_raw_bytes": 30460422,
+        "sum_consumed_bytes": 30460422,
+        "max_chunk_count": 18,
+        "route_counts": {
+          "short_sym": 0,
+          "short_query": 1904,
+          "short_doc": 28045,
+          "long_w_long": 9079
+        },
+        "modes_seen": {
+          "sym": 0,
+          "query": 1904,
+          "doc": 37124
+        }
+      },
+      "note": ""
+    },
+    "jaqket": {
+      "category": "Retrieval",
+      "provenance_layer": "wiki_related_9",
+      "metric_name": "ndcg@10",
+      "metric_value": 0.42365579660545405,
+      "elapsed_sec": 3218.017,
+      "encode_stats": {
+        "calls": 3,
+        "cache_hits": 0,
+        "cache_misses": 3,
+        "shards_reused": 0,
+        "shards_computed": 4,
+        "total_texts": 116221,
+        "empty_texts": 0,
+        "truncated_texts": 0,
+        "long_query_trunc1024_count": 0,
+        "short_count": 11795,
+        "long_count": 104426,
+        "max_raw_bytes": 487231,
+        "sum_raw_bytes": 1082627883,
+        "sum_consumed_bytes": 1082627883,
+        "max_chunk_count": 477,
+        "route_counts": {
+          "short_sym": 0,
+          "short_query": 1992,
+          "short_doc": 9803,
+          "long_w_long": 104426
+        },
+        "modes_seen": {
+          "sym": 0,
+          "query": 1992,
+          "doc": 114229
+        }
+      },
+      "note": ""
+    },
+    "esci": {
+      "category": "Reranking",
+      "provenance_layer": "non_wiki_17",
+      "metric_name": "ndcg@10",
+      "metric_value": 0.9236147080726266,
+      "elapsed_sec": 532.344,
+      "encode_stats": {
+        "calls": 3,
+        "cache_hits": 0,
+        "cache_misses": 3,
+        "shards_reused": 0,
+        "shards_computed": 4,
+        "total_texts": 155995,
+        "empty_texts": 0,
+        "truncated_texts": 0,
+        "long_query_trunc1024_count": 0,
+        "short_count": 97988,
+        "long_count": 58007,
+        "max_raw_bytes": 4482,
+        "sum_raw_bytes": 153831089,
+        "sum_consumed_bytes": 153831089,
+        "max_chunk_count": 5,
+        "route_counts": {
+          "short_sym": 0,
+          "short_query": 5996,
+          "short_doc": 91992,
+          "long_w_long": 58007
+        },
+        "modes_seen": {
+          "sym": 0,
+          "query": 5996,
+          "doc": 149999
+        }
+      },
+      "note": ""
+    },
+    "amazon_review_classification": {
+      "category": "Classification",
+      "provenance_layer": "non_wiki_17",
+      "metric_name": "macro_f1",
+      "metric_value": 0.518161388429976,
+      "elapsed_sec": 282.806,
+      "encode_stats": {
+        "calls": 3,
+        "cache_hits": 0,
+        "cache_misses": 3,
+        "shards_reused": 0,
+        "shards_computed": 4,
+        "total_texts": 210000,
+        "empty_texts": 0,
+        "truncated_texts": 0,
+        "long_query_trunc1024_count": 0,
+        "short_count": 204390,
+        "long_count": 5610,
+        "max_raw_bytes": 4126,
+        "sum_raw_bytes": 68301112,
+        "sum_consumed_bytes": 68301112,
+        "max_chunk_count": 5,
+        "route_counts": {
+          "short_sym": 204390,
+          "short_query": 0,
+          "short_doc": 0,
+          "long_w_long": 5610
+        },
+        "modes_seen": {
+          "sym": 210000,
+          "query": 0,
+          "doc": 0
+        }
+      },
+      "note": ""
+    },
+    "jqara": {
+      "category": "Reranking",
+      "provenance_layer": "wiki_related_9",
+      "metric_name": "ndcg@10",
+      "metric_value": 0.40497227652781975,
+      "elapsed_sec": 601.923,
+      "encode_stats": {
+        "calls": 3,
+        "cache_hits": 0,
+        "cache_misses": 3,
+        "shards_reused": 0,
+        "shards_computed": 5,
+        "total_texts": 254013,
+        "empty_texts": 0,
+        "truncated_texts": 0,
+        "long_query_trunc1024_count": 0,
+        "short_count": 194464,
+        "long_count": 59549,
+        "max_raw_bytes": 1282,
+        "sum_raw_bytes": 161584669,
+        "sum_consumed_bytes": 161584669,
+        "max_chunk_count": 2,
+        "route_counts": {
+          "short_sym": 0,
+          "short_query": 3404,
+          "short_doc": 191060,
+          "long_w_long": 59549
+        },
+        "modes_seen": {
+          "sym": 0,
+          "query": 3404,
+          "doc": 250609
+        }
+      },
+      "note": ""
+    },
+    "jacwir_retrieval": {
+      "category": "Retrieval",
+      "provenance_layer": "non_wiki_17",
+      "metric_name": "ndcg@10",
+      "metric_value": 0.7009491846930356,
+      "elapsed_sec": 785.313,
+      "encode_stats": {
+        "calls": 3,
+        "cache_hits": 0,
+        "cache_misses": 3,
+        "shards_reused": 0,
+        "shards_computed": 8,
+        "total_texts": 518107,
+        "empty_texts": 0,
+        "truncated_texts": 0,
+        "long_query_trunc1024_count": 0,
+        "short_count": 518107,
+        "long_count": 0,
+        "max_raw_bytes": 735,
+        "sum_raw_bytes": 253299572,
+        "sum_consumed_bytes": 253299572,
+        "max_chunk_count": 0,
+        "route_counts": {
+          "short_sym": 0,
+          "short_query": 5000,
+          "short_doc": 513107,
+          "long_w_long": 0
+        },
+        "modes_seen": {
+          "sym": 0,
+          "query": 5000,
+          "doc": 513107
+        }
+      },
+      "note": ""
+    },
+    "jacwir_reranking": {
+      "category": "Reranking",
+      "provenance_layer": "non_wiki_17",
+      "metric_name": "ndcg@10",
+      "metric_value": 0.7831597354271308,
+      "elapsed_sec": 939.493,
+      "encode_stats": {
+        "calls": 3,
+        "cache_hits": 0,
+        "cache_misses": 3,
+        "shards_reused": 0,
+        "shards_computed": 8,
+        "total_texts": 518107,
+        "empty_texts": 0,
+        "truncated_texts": 0,
+        "long_query_trunc1024_count": 0,
+        "short_count": 518107,
+        "long_count": 0,
+        "max_raw_bytes": 735,
+        "sum_raw_bytes": 253299572,
+        "sum_consumed_bytes": 253299572,
+        "max_chunk_count": 0,
+        "route_counts": {
+          "short_sym": 0,
+          "short_query": 5000,
+          "short_doc": 513107,
+          "long_w_long": 0
+        },
+        "modes_seen": {
+          "sym": 0,
+          "query": 5000,
+          "doc": 513107
+        }
+      },
+      "note": ""
+    }
+  }
+}

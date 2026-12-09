@@ -1,0 +1,26 @@
+{
+  "run_id": "phase27_diag_jmteb26_colab_a",
+  "started_at": "2026-12-08T21:14:52+0000",
+  "bundle_manifest_sha256": "aefcf470b5405f6de68b91659f2747f78fbbe5b7037c862ea93c7b367f869e67",
+  "profile": "unbounded",
+  "infer_dtype": "bf16",
+  "hf_repo": "sbintuitions/JMTEB",
+  "hf_dataset_revision": "6064d6d00e3eccca0f9673621022b409f79d1a18",
+  "jmteb_evaluator": {
+    "repo_dir": "/content/JMTEB",
+    "commit": "2ff5affa1c88dd4e29537802b4d74b0910f76261",
+    "git_diff_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "dirty": false
+  },
+  "preflight": {
+    "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+    "python": "3.13.16",
+    "torch": "2.14.1+cu130",
+    "cuda_available": true,
+    "out_disk_free_gb": 223.18,
+    "cache_disk_free_gb": 223.18,
+    "gpu_name": "NVIDIA L4",
+    "gpu_vram_gb": 22.03
+  },
+  "max_gpu_hours": 3.0
+}

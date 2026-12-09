@@ -1,0 +1,117 @@
+{
+  "task_name": "japanese_sentiment_classification",
+  "category": "Classification",
+  "provenance_layer": "non_wiki_17",
+  "metric_name": "macro_f1",
+  "metric_value": 0.8845063449583619,
+  "details": {
+    "optimal_classifier_name": "logreg",
+    "val_scores": {
+      "knn_cosine_k_2": {
+        "accuracy": 0.8908765652951699,
+        "macro_f1": 0.8897967626086578
+      },
+      "logreg": {
+        "accuracy": 0.9147286821705426,
+        "macro_f1": 0.9117918058419983
+      }
+    },
+    "test_scores": {
+      "logreg": {
+        "accuracy": 0.8898902821316614,
+        "macro_f1": 0.8845063449583619
+      }
+    }
+  },
+  "elapsed_sec": 25.64,
+  "encode_stats": {
+    "calls": 3,
+    "cache_hits": 0,
+    "cache_misses": 3,
+    "shards_reused": 0,
+    "shards_computed": 3,
+    "total_texts": 14060,
+    "empty_texts": 0,
+    "truncated_texts": 0,
+    "long_query_trunc1024_count": 0,
+    "short_count": 13478,
+    "long_count": 582,
+    "max_raw_bytes": 2886,
+    "sum_raw_bytes": 4475285,
+    "sum_consumed_bytes": 4475285,
+    "max_chunk_count": 3,
+    "route_counts": {
+      "short_sym": 13478,
+      "short_query": 0,
+      "short_doc": 0,
+      "long_w_long": 582
+    },
+    "modes_seen": {
+      "sym": 14060,
+      "query": 0,
+      "doc": 0
+    }
+  },
+  "splits_provenance": {
+    "train": {
+      "hf_repo": "sbintuitions/JMTEB",
+      "hf_revision": "6064d6d00e3eccca0f9673621022b409f79d1a18",
+      "hf_name": "japanese_sentiment_classification",
+      "hf_split": "train",
+      "num_rows": 9831,
+      "columns": [
+        "text",
+        "label"
+      ],
+      "cache_files": [
+        {
+          "filename": "jmteb-train.arrow",
+          "sha256": "9ef8a98b1e99b0a2b9272e2c2abda12c60bc06a297dfcfdd9a7e90605293af4e"
+        }
+      ],
+      "ordered_input_sha256": "0833813810c233d76af92690039e798210b727a0bb62af9ea66e62a27f5b1ad1"
+    },
+    "val": {
+      "hf_repo": "sbintuitions/JMTEB",
+      "hf_revision": "6064d6d00e3eccca0f9673621022b409f79d1a18",
+      "hf_name": "japanese_sentiment_classification",
+      "hf_split": "validation",
+      "num_rows": 1677,
+      "columns": [
+        "text",
+        "label"
+      ],
+      "cache_files": [
+        {
+          "filename": "jmteb-validation.arrow",
+          "sha256": "4653f92f37ca6983f51755584e8d18d72ce5f949c6cdfd92772cbf41f15042cc"
+        }
+      ],
+      "ordered_input_sha256": "f44d291bd8b371870599838f2530fe26239b3d5ceaf13c4e4d08449062d29ca6"
+    },
+    "test": {
+      "hf_repo": "sbintuitions/JMTEB",
+      "hf_revision": "6064d6d00e3eccca0f9673621022b409f79d1a18",
+      "hf_name": "japanese_sentiment_classification",
+      "hf_split": "test",
+      "num_rows": 2552,
+      "columns": [
+        "text",
+        "label"
+      ],
+      "cache_files": [
+        {
+          "filename": "jmteb-test.arrow",
+          "sha256": "a7a4097bc791e8c14cbae929b87722a80428bff5a0e4edcd5fffd08a71c3a8ee"
+        }
+      ],
+      "ordered_input_sha256": "0cc7942f6810f291aba6a82197ee39b890efea5d2debe4ce2f59d1cc4afa778c"
+    }
+  },
+  "bundle_manifest_sha256": "aefcf470b5405f6de68b91659f2747f78fbbe5b7037c862ea93c7b367f869e67",
+  "hf_dataset_revision": "6064d6d00e3eccca0f9673621022b409f79d1a18",
+  "profile": "unbounded",
+  "infer_dtype": "bf16",
+  "note": "",
+  "completed_at": "2026-12-08T21:46:16+0000"
+}

@@ -1,0 +1,314 @@
+{
+  "schema_version": 1,
+  "run_id": "phase27_diag_jmteb_colab_v1",
+  "status": "complete",
+  "stage27d_gate_passed": false,
+  "diagnostic_baseline_note": "Stage 27D gate未達(passed=false)を明記した診断的JMTEB v1全28タスクベースライン(P27_Full_s22, seed=22, profile=unbounded, bf16, NVIDIA L4)。",
+  "model_id": "P27_Full_s22",
+  "seed": 22,
+  "profile": "unbounded",
+  "infer_dtype": "bf16",
+  "gpu_name": "NVIDIA L4",
+  "bundle_manifest_sha256": "aefcf470b5405f6de68b91659f2747f78fbbe5b7037c862ea93c7b367f869e67",
+  "hf_repo": "sbintuitions/JMTEB",
+  "hf_dataset_revision": "6064d6d00e3eccca0f9673621022b409f79d1a18",
+  "jmteb_commit": "2ff5affa1c88dd4e29537802b4d74b0910f76261",
+  "completed_tasks": 28,
+  "expected_tasks": 28,
+  "missing_tasks": [],
+  "task_macro_average_28": 0.6444831392073548,
+  "category_macro_average_5": 0.6596958272969999,
+  "phase_a_26_reference": {
+    "task_macro_average_26": 0.6752134893856204,
+    "category_macro_average_5": 0.6751553309442297
+  },
+  "category_averages": {
+    "STS": 0.8070047071959972,
+    "Clustering": 0.4667868890733054,
+    "Classification": 0.6753778007000488,
+    "Retrieval": 0.5928274189525736,
+    "Reranking": 0.7564823205630745
+  },
+  "category_counts": {
+    "STS": 2,
+    "Clustering": 3,
+    "Classification": 7,
+    "Retrieval": 11,
+    "Reranking": 5
+  },
+  "provenance_layers": {
+    "non_wiki_17": {
+      "count": 17,
+      "mean": 0.745295028106327
+    },
+    "wiki_related_9": {
+      "count": 9,
+      "mean": 0.5428372495798413
+    },
+    "phase_b_wiki_2": {
+      "count": 2,
+      "mean": 0.24498858688990222
+    }
+  },
+  "gpu_hours_summary": {
+    "phase_a_gpu_hours": 2.386,
+    "phase_b_gpu_hours": 4.273,
+    "total_gpu_hours": 6.659
+  },
+  "tasks": {
+    "amazon_counterfactual_classification": {
+      "phase": "phase_a_26",
+      "category": "Classification",
+      "provenance_layer": "non_wiki_17",
+      "metric_name": "macro_f1",
+      "metric_value": 0.5440937194923527,
+      "elapsed_sec": 14.692,
+      "sha256": "00b811f6ea9ae3f0cf67197dc3edfde355629aba06f0d98855af74d919022b04"
+    },
+    "amazon_review_classification": {
+      "phase": "phase_a_26",
+      "category": "Classification",
+      "provenance_layer": "non_wiki_17",
+      "metric_name": "macro_f1",
+      "metric_value": 0.518161388429976,
+      "elapsed_sec": 282.806,
+      "sha256": "05fa79d8a65a8b4cf08aebb7c8147f60256ae912e7477870e699ef1a25dadfca"
+    },
+    "esci": {
+      "phase": "phase_a_26",
+      "category": "Reranking",
+      "provenance_layer": "non_wiki_17",
+      "metric_name": "ndcg@10",
+      "metric_value": 0.9236147080726266,
+      "elapsed_sec": 532.344,
+      "sha256": "f4a6bccb094b088313420104d8bbd5691391f7560ccdfde8b96525a0aa20a9d8"
+    },
+    "jacwir_reranking": {
+      "phase": "phase_a_26",
+      "category": "Reranking",
+      "provenance_layer": "non_wiki_17",
+      "metric_name": "ndcg@10",
+      "metric_value": 0.7831597354271308,
+      "elapsed_sec": 939.493,
+      "sha256": "23a81fb96be7d2669ca57babdbf722fe4513fb050d7092a0ce371fb592bdf735"
+    },
+    "jacwir_retrieval": {
+      "phase": "phase_a_26",
+      "category": "Retrieval",
+      "provenance_layer": "non_wiki_17",
+      "metric_name": "ndcg@10",
+      "metric_value": 0.7009491846930356,
+      "elapsed_sec": 785.313,
+      "sha256": "763cfe2b0a9f4aa98f09f6ab1cc4ac813917dcd8418a9997c20af0651bd00288"
+    },
+    "jagovfaqs_22k": {
+      "phase": "phase_a_26",
+      "category": "Retrieval",
+      "provenance_layer": "non_wiki_17",
+      "metric_name": "ndcg@10",
+      "metric_value": 0.5712178832275261,
+      "elapsed_sec": 108.329,
+      "sha256": "c6aa71a005f136ba2dd2e8f0ef4a44d3ab204857b79d83b8d453b3dc79853986"
+    },
+    "japanese_sentiment_classification": {
+      "phase": "phase_a_26",
+      "category": "Classification",
+      "provenance_layer": "non_wiki_17",
+      "metric_name": "macro_f1",
+      "metric_value": 0.8845063449583619,
+      "elapsed_sec": 25.64,
+      "sha256": "b89dbb8dc3588a98950c30aad06fbed5fb0ee645d8ff3a868331ebce6edaa48c"
+    },
+    "jaqket": {
+      "phase": "phase_a_26",
+      "category": "Retrieval",
+      "provenance_layer": "wiki_related_9",
+      "metric_name": "ndcg@10",
+      "metric_value": 0.42365579660545405,
+      "elapsed_sec": 3218.017,
+      "sha256": "aa96bc5873fb84fe08abadaef8596ca1ff7eba9f91e99179a0d1f442753a4a01"
+    },
+    "jqara": {
+      "phase": "phase_a_26",
+      "category": "Reranking",
+      "provenance_layer": "wiki_related_9",
+      "metric_name": "ndcg@10",
+      "metric_value": 0.40497227652781975,
+      "elapsed_sec": 601.923,
+      "sha256": "564bdba71742efb1c63fe82e21a22852d848352acde179d9b830bfc63449c960"
+    },
+    "jsick": {
+      "phase": "phase_a_26",
+      "category": "STS",
+      "provenance_layer": "non_wiki_17",
+      "metric_name": "spearman",
+      "metric_value": 0.814094121093166,
+      "elapsed_sec": 11.181,
+      "sha256": "409eebd56aa4450ef056b040f6182e78ce6bcd465f96ee2b1e7858f93f3a50e4"
+    },
+    "jsts": {
+      "phase": "phase_a_26",
+      "category": "STS",
+      "provenance_layer": "non_wiki_17",
+      "metric_name": "spearman",
+      "metric_value": 0.7999152932988283,
+      "elapsed_sec": 18.501,
+      "sha256": "62d6419252dae8f88a8d075d8d96c54e6e495491a44007ed81e51f8e065c02fc"
+    },
+    "livedoor_news": {
+      "phase": "phase_a_26",
+      "category": "Clustering",
+      "provenance_layer": "non_wiki_17",
+      "metric_name": "v_measure_score",
+      "metric_value": 0.5436829045155496,
+      "elapsed_sec": 36.418,
+      "sha256": "be6ecf5c186930e5a8ce04fe17f6b75fd57d50e1334b7a899d9c8e9010332e1b"
+    },
+    "massive_intent_classification": {
+      "phase": "phase_a_26",
+      "category": "Classification",
+      "provenance_layer": "non_wiki_17",
+      "metric_name": "macro_f1",
+      "metric_value": 0.7204406558235232,
+      "elapsed_sec": 39.781,
+      "sha256": "f9fff2162063f3561b5064384a13095b7e004de0019fbcf1913f9dcb5bd1443b"
+    },
+    "massive_scenario_classification": {
+      "phase": "phase_a_26",
+      "category": "Classification",
+      "provenance_layer": "non_wiki_17",
+      "metric_name": "macro_f1",
+      "metric_value": 0.8781483814773867,
+      "elapsed_sec": 33.939,
+      "sha256": "d09c9b89a258b3f13bebb1c4af3be6ad7149f6d0d74f9ff7ad8af827e2350080"
+    },
+    "mewsc16": {
+      "phase": "phase_a_26",
+      "category": "Clustering",
+      "provenance_layer": "wiki_related_9",
+      "metric_name": "v_measure_score",
+      "metric_value": 0.4937387063606539,
+      "elapsed_sec": 8.109,
+      "sha256": "d5980d63fa3079c60d6487d84db91be2dbf3eda4839a705ef3f1037a98a273a2"
+    },
+    "mintaka_retrieval": {
+      "phase": "phase_a_26",
+      "category": "Retrieval",
+      "provenance_layer": "wiki_related_9",
+      "metric_name": "ndcg@10",
+      "metric_value": 0.3220497515534925,
+      "elapsed_sec": 43.289,
+      "sha256": "47beee776fb86f5c874058859ec64c1a7ab00fbcf3cf6728f2afcf356936dfc2"
+    },
+    "miracl_reranking": {
+      "phase": "phase_a_26",
+      "category": "Reranking",
+      "provenance_layer": "wiki_related_9",
+      "metric_name": "ndcg@10",
+      "metric_value": 0.7111795751994585,
+      "elapsed_sec": 120.71,
+      "sha256": "3ae5a7e6efbb87948708797683ee1f4844c7e2fca13ab172e749c07777075025"
+    },
+    "mldr_reranking": {
+      "phase": "phase_a_26",
+      "category": "Reranking",
+      "provenance_layer": "wiki_related_9",
+      "metric_name": "ndcg@10",
+      "metric_value": 0.9594853075883367,
+      "elapsed_sec": 301.17,
+      "sha256": "4d6d49a5ae82476519e4985cd0463e162d0a390635da310d51a7f2f0e135b75f"
+    },
+    "mldr_retrieval": {
+      "phase": "phase_a_26",
+      "category": "Retrieval",
+      "provenance_layer": "wiki_related_9",
+      "metric_name": "ndcg@10",
+      "metric_value": 0.41435418731255225,
+      "elapsed_sec": 1205.238,
+      "sha256": "f6201ec06d09a6057da7181139ff8abc04cffa0c9eac7ba8f98fb83eae6f33f8"
+    },
+    "nlp_journal_abs_article": {
+      "phase": "phase_a_26",
+      "category": "Retrieval",
+      "provenance_layer": "non_wiki_17",
+      "metric_name": "ndcg@10",
+      "metric_value": 0.9433362584223924,
+      "elapsed_sec": 130.221,
+      "sha256": "ed168ae9e56c8e5e7f4dfd14033e007d1ce8d9f276496c0441fdf34bd2213b28"
+    },
+    "nlp_journal_abs_intro": {
+      "phase": "phase_a_26",
+      "category": "Retrieval",
+      "provenance_layer": "non_wiki_17",
+      "metric_name": "ndcg@10",
+      "metric_value": 0.9486440198048306,
+      "elapsed_sec": 23.908,
+      "sha256": "7f5428a1c5eb49c659a7a5816d9488c354c7d2c2ee8291dda0abd5ec025adb76"
+    },
+    "nlp_journal_title_abs": {
+      "phase": "phase_a_26",
+      "category": "Retrieval",
+      "provenance_layer": "non_wiki_17",
+      "metric_name": "ndcg@10",
+      "metric_value": 0.8684527538399011,
+      "elapsed_sec": 17.917,
+      "sha256": "8d2f32d92d61b07b5e3dd75b144a45d636c020f471710ff7c4f3db8e60fe86ca"
+    },
+    "nlp_journal_title_intro": {
+      "phase": "phase_a_26",
+      "category": "Retrieval",
+      "provenance_layer": "non_wiki_17",
+      "metric_name": "ndcg@10",
+      "metric_value": 0.8384645992393204,
+      "elapsed_sec": 20.332,
+      "sha256": "208513bc166f5c10c0a593a98e218bb85135240f24f5980ecd96bb799ed434f4"
+    },
+    "sib200_japanese_classification": {
+      "phase": "phase_a_26",
+      "category": "Classification",
+      "provenance_layer": "wiki_related_9",
+      "metric_name": "macro_f1",
+      "metric_value": 0.793160588727091,
+      "elapsed_sec": 10.164,
+      "sha256": "d38fa79a8d13c8014aa01cd193e4c6a3828fcceab5c12d8a6979f08e9ac64e82"
+    },
+    "sib200_japanese_clustering": {
+      "phase": "phase_a_26",
+      "category": "Clustering",
+      "provenance_layer": "wiki_related_9",
+      "metric_name": "v_measure_score",
+      "metric_value": 0.3629390563437127,
+      "elapsed_sec": 13.165,
+      "sha256": "65601f38f6cf08c1380db43e9e3b91e945f8ab40f8a02f737693780141adf2cf"
+    },
+    "wrime_classification": {
+      "phase": "phase_a_26",
+      "category": "Classification",
+      "provenance_layer": "non_wiki_17",
+      "metric_name": "macro_f1",
+      "metric_value": 0.3891335259916501,
+      "elapsed_sec": 47.17,
+      "sha256": "ba1a7e18f826d24842b1a33ed58eaae93de773ce83806e81c708e68eb381f4e6"
+    },
+    "miracl_retrieval": {
+      "phase": "phase_b_2",
+      "category": "Retrieval",
+      "provenance_layer": "phase_b_wiki_2",
+      "metric_name": "ndcg@10",
+      "metric_value": 0.3110611663840164,
+      "elapsed_sec": 7603.335,
+      "cumulative_budget_sec": 15381.052,
+      "sha256": "28b3bbcb0d8f4a693477010183d0abb069bbf6815f2f0db8712d26f824992ac0"
+    },
+    "mrtydi": {
+      "phase": "phase_b_2",
+      "category": "Retrieval",
+      "provenance_layer": "phase_b_wiki_2",
+      "metric_name": "ndcg@10",
+      "metric_value": 0.17891600739578803,
+      "elapsed_sec": 800.838,
+      "cumulative_budget_sec": 7831.323,
+      "sha256": "e140acf74c33dd5e2d3bcaf08a0a83d39b10d770f8d32158bd9769567ad1ec32"
+    }
+  }
+}

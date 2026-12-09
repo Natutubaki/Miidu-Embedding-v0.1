@@ -1,0 +1,113 @@
+{
+  "task_name": "jsts",
+  "category": "STS",
+  "provenance_layer": "non_wiki_17",
+  "metric_name": "spearman",
+  "metric_value": 0.7999152932988283,
+  "details": {
+    "optimal_similarity_metric": "dot_score",
+    "val_scores": {
+      "cosine_similarity": {
+        "pearson": 0.8204232085631795,
+        "spearman": 0.7681881955143762
+      },
+      "manhatten_distance": {
+        "pearson": 0.8043437231450392,
+        "spearman": 0.7675566311937927
+      },
+      "euclidean_distance": {
+        "pearson": 0.8043437231450392,
+        "spearman": 0.7675566311937927
+      },
+      "dot_score": {
+        "pearson": 0.8204232022390762,
+        "spearman": 0.7681886447257205
+      }
+    },
+    "test_scores": {
+      "dot_score": {
+        "pearson": 0.8501686962310935,
+        "spearman": 0.7999152932988283
+      }
+    }
+  },
+  "elapsed_sec": 18.501,
+  "encode_stats": {
+    "calls": 4,
+    "cache_hits": 0,
+    "cache_misses": 4,
+    "shards_reused": 0,
+    "shards_computed": 4,
+    "total_texts": 27816,
+    "empty_texts": 0,
+    "truncated_texts": 0,
+    "long_query_trunc1024_count": 0,
+    "short_count": 27816,
+    "long_count": 0,
+    "max_raw_bytes": 385,
+    "sum_raw_bytes": 1904756,
+    "sum_consumed_bytes": 1904756,
+    "max_chunk_count": 0,
+    "route_counts": {
+      "short_sym": 27816,
+      "short_query": 0,
+      "short_doc": 0,
+      "long_w_long": 0
+    },
+    "modes_seen": {
+      "sym": 27816,
+      "query": 0,
+      "doc": 0
+    }
+  },
+  "splits_provenance": {
+    "val": {
+      "hf_repo": "sbintuitions/JMTEB",
+      "hf_revision": "6064d6d00e3eccca0f9673621022b409f79d1a18",
+      "hf_name": "jsts",
+      "hf_split": "train",
+      "num_rows": 12451,
+      "columns": [
+        "sentence_pair_id",
+        "yjcaptions_id",
+        "sentence1",
+        "sentence2",
+        "label"
+      ],
+      "cache_files": [
+        {
+          "filename": "jmteb-train.arrow",
+          "sha256": "69f95f85663e51553626a031d03bcc82494dd8e03149fa5ae4450a3f332639e8"
+        }
+      ],
+      "ordered_input_sha256": "865cc078e2b6eb4b25855b07ff8883fce9327461840da4789c4b7c6a61842f1d"
+    },
+    "test": {
+      "hf_repo": "sbintuitions/JMTEB",
+      "hf_revision": "6064d6d00e3eccca0f9673621022b409f79d1a18",
+      "hf_name": "jsts",
+      "hf_split": "test",
+      "num_rows": 1457,
+      "columns": [
+        "sentence_pair_id",
+        "yjcaptions_id",
+        "sentence1",
+        "sentence2",
+        "label"
+      ],
+      "cache_files": [
+        {
+          "filename": "jmteb-test.arrow",
+          "sha256": "350ccac577c579d36ca41a77d3e19aedea01ef65ea9eab655af7de7572d63154"
+        }
+      ],
+      "ordered_input_sha256": "0b950f11cb0705b934281576a779d4d717fbd6c29b0c7a61bb99b7ca90398d2f"
+    }
+  },
+  "bundle_manifest_sha256": "aefcf470b5405f6de68b91659f2747f78fbbe5b7037c862ea93c7b367f869e67",
+  "hf_dataset_revision": "6064d6d00e3eccca0f9673621022b409f79d1a18",
+  "profile": "unbounded",
+  "infer_dtype": "bf16",
+  "note": "PI-authorized single-pass public JSTS evaluation; aggregate JSON only",
+  "completed_at": "2026-12-08T21:45:50+0000"
+}
